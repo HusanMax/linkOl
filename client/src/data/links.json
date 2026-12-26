@@ -799,51 +799,6 @@
     "resourceType": "movie"
   },
   {
-    "id": "book-pride-prejudice",
-    "title": "Pride and Prejudice",
-    "url": "https://www.gutenberg.org/ebooks/1342",
-    "description": "Jane Austenning klassik romani. Project Gutenberg orqali bepul onlayn o‘qish va yuklab olish mumkin.",
-    "category": "Learning",
-    "tags": [
-      "book",
-      "classic",
-      "austen"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "book"
-  },
-  {
-    "id": "book-sherlock-holmes",
-    "title": "The Adventures of Sherlock Holmes",
-    "url": "https://www.gutenberg.org/ebooks/1661",
-    "description": "Arthur Conan Doylening mashhur detektiv hikoyalari to‘plami, bepul raqamli formatda.",
-    "category": "Learning",
-    "tags": [
-      "book",
-      "detective",
-      "doyle"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "book"
-  },
-  {
-    "id": "book-frankenstein",
-    "title": "Frankenstein",
-    "url": "https://www.gutenberg.org/ebooks/84",
-    "description": "Mary Shelleyning ilm, mas’uliyat va insoniylik haqida o‘ylantiradigan gotik romani.",
-    "category": "Learning",
-    "tags": [
-      "book",
-      "gothic",
-      "shelley"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "book"
-  },
-  {
     "id": "telegram-samarbadriddinov",
     "title": "Sammi va Sammi Agency",
     "url": "https://t.me/samarbadriddinov",
@@ -1282,75 +1237,1062 @@
     "createdAt": "2026-12-23T00:00:00.000Z",
     "resourceType": "telegram"
   },
-  {"id":"youtube-sajjaad-khader","title":"Sajjaad Khader","url":"https://www.youtube.com/@SajjaadKhader","description":"Texnologiyaga kirish, IT karyera va katta kompaniyalarda ishlash bo‘yicha maslahatlar.","category":"Learning","tags":["youtube","career","tech"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-bart-slodyczka","title":"Bart Slodyczka","url":"https://www.youtube.com/@BartSlodyczka","description":"AI vositalari va modellari bo‘yicha amaliy qo‘llanmalar va yangiliklar.","category":"AI Tools","tags":["youtube","ai","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-xqcow","title":"xQcOW","url":"https://www.youtube.com/@xQcOW","description":"xQc strimlaridan gameplay, reaksiyalar va ko‘ngilochar lavhalar.","category":"Entertainment","tags":["youtube","stream","gaming"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-driftwood-intelligence","title":"Driftwood Intelligence","url":"https://www.youtube.com/@DriftwoodIntelligence","description":"Texnologiya va biznes voqealarini, ayniqsa Xitoy bozorini tahlil qiluvchi kanal.","category":"Marketing","tags":["youtube","technology","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-azizrakhimov","title":"Aziz Rakhimov","url":"https://www.youtube.com/@azizrakhimov","description":"Kitoblardan parchalar, iqtiboslar va podkast suhbatlar.","category":"Learning","tags":["youtube","books","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-qizilchiziq","title":"Qizil Chiziq","url":"https://www.youtube.com/@qizil%C3%A7iziq","description":"Fan, psixologiya va sotsiologiya mavzulariga sodda ilmiy izohlar.","category":"Learning","tags":["youtube","science","psychology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-codingkoalaa","title":"The Coding Koala","url":"https://www.youtube.com/@thecodingkoalaa","description":"Computer science, dasturlash va texnologik biznes haqida videolar.","category":"Dev Tools","tags":["youtube","coding","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-linus-tech-tips","title":"Linus Tech Tips","url":"https://www.youtube.com/@LinusTechTips","description":"Iste’molchi texnologiyalari, qurilmalar va texnika sharhlari.","category":"Dev Tools","tags":["youtube","hardware","reviews"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-stefan-mischook","title":"Stefan Mischook","url":"https://www.youtube.com/@StefanMischook","description":"Web dasturlash, tadbirkorlik va texnologik ta’lim bo‘yicha maslahatlar.","category":"Learning","tags":["youtube","web-development","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-islomuz","title":"Islom.uz","url":"https://www.youtube.com/@islomuz","description":"Islom.uz portalining rasmiy islomiy ma’rifat va diniy ta’lim kanali.","category":"Learning","tags":["youtube","islam","education"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-codewithyousaf","title":"Code With Yousaf","url":"https://www.youtube.com/@codewithyousaf","description":"React, Node.js, MERN va AI coding vositalari bilan amaliy loyihalar.","category":"Dev Tools","tags":["youtube","react","ai-coding"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-theprimetimeagen","title":"ThePrimeTimeagen","url":"https://www.youtube.com/@ThePrimeTimeagen","description":"Dasturlash, dasturchilar hayoti va strimlardan texnologik lavhalar.","category":"Dev Tools","tags":["youtube","programming","stream"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-bekolimjon","title":"Bek Olimjon","url":"https://www.youtube.com/@bekolimjon","description":"O‘zbek tilida ilm, oftalmologiya va foydali suhbatlar.","category":"Learning","tags":["youtube","uzbek","science"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-azim","title":"Azim","url":"https://www.youtube.com/@azim","description":"Dasturchi hayoti va dasturlash tajribalariga oid hikoyalar.","category":"Dev Tools","tags":["youtube","developer","stories"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-bart-localai","title":"Bart Explains Local AI","url":"https://www.youtube.com/@bartexplainslocalai","description":"Uy sharoitida local AI modellarini ishga tushirish bo‘yicha darslar.","category":"AI Tools","tags":["youtube","local-ai","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-fnnhq","title":"FNN HQ","url":"https://www.youtube.com/@fnnhq","description":"Fintech yangiliklarini tahlil qiluvchi qisqa brifinglar.","category":"Marketing","tags":["youtube","fintech","news"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-changelog","title":"The Changelog","url":"https://www.youtube.com/@Changelog","description":"Open source, dasturlash, AI va web haqida developer podkastlari.","category":"Dev Tools","tags":["youtube","podcast","opensource"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-kaiexplains","title":"Kai Explains","url":"https://www.youtube.com/@kaiexplainsYT","description":"AI yangiliklari, vositalari va sun’iy intellekt trendlari.","category":"AI Tools","tags":["youtube","ai","news"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-hnasr","title":"Hussein Nasser","url":"https://www.youtube.com/@hnasr","description":"Software engineering, backend va amaliy kod misollari.","category":"Dev Tools","tags":["youtube","backend","engineering"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-ulugbek-samigjonov","title":"Ulugbek Samigjonov","url":"https://www.youtube.com/@UlugbekSamigjonov","description":"Web dasturlash kurslari, amaliy mashqlar va IT karyera yo‘li.","category":"Learning","tags":["youtube","web-development","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-lex-fridman","title":"Lex Fridman Podcast","url":"https://www.youtube.com/@lexfridman","description":"Texnologiya, fan, AI va insoniyat kelajagi haqida podkastlar.","category":"Learning","tags":["youtube","podcast","technology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-syntaxfm","title":"Syntax","url":"https://www.youtube.com/@syntaxfm","description":"Frontend, full-stack va AI engineering haqida developer podkasti.","category":"Dev Tools","tags":["youtube","javascript","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-learn-english-tv","title":"Learn English With TV Series","url":"https://www.youtube.com/@LearnEnglishWithTVSeries","description":"Serial va filmlar orqali real ingliz tili, talaffuz va lug‘at darslari.","category":"Learning","tags":["youtube","english","language"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-english-with-lucy","title":"English with Lucy","url":"https://www.youtube.com/@EnglishwithLucy","description":"B1–C2 o‘quvchilar uchun ingliz tili, grammatika va talaffuz darslari.","category":"Learning","tags":["youtube","english","grammar"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-beyond-coding","title":"Beyond Coding","url":"https://www.youtube.com/@BeyondCoding","description":"Dasturchilar uchun texnik mahorat, AI, product fikrlash va karyera.","category":"Learning","tags":["youtube","career","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-11fs","title":"11:FS","url":"https://www.youtube.com/@11FS","description":"Fintech, bank, to‘lovlar va moliyaviy texnologiyalar haqidagi ko‘rsatuvlar.","category":"Marketing","tags":["youtube","fintech","banking"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-engvid-ronnie","title":"engVid: Ronnie","url":"https://www.youtube.com/@engvidRonnie","description":"Ingliz tili talaffuzi, grammatika, lug‘at va kundalik iboralar darslari.","category":"Learning","tags":["youtube","english","lessons"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-ycombinator","title":"Y Combinator","url":"https://www.youtube.com/@ycombinator","description":"Startap maslahatlari, founder hikoyalari, investitsiya va texnologik biznes.","category":"Marketing","tags":["youtube","startup","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-london-fintech","title":"The London FinTech Podcast","url":"https://www.youtube.com/@TheLondonFintechPodcast","description":"Fintech va moliyaviy xizmatlar kelajagi haqida mutaxassislar podkasti.","category":"Marketing","tags":["youtube","fintech","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-realsoft-uz","title":"RealSoft Uz","url":"https://www.youtube.com/@RealSoftUz","description":"O‘zbekiston IT kompaniyasining dasturiy mahsulotlari va texnologiya yangiliklari.","category":"Dev Tools","tags":["youtube","uzbekistan","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-developer-voices","title":"Developer Voices","url":"https://www.youtube.com/@DeveloperVoices","description":"Dasturchilar va texnik yetakchilar bilan software kelajagi haqida suhbatlar.","category":"Dev Tools","tags":["youtube","developers","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-bit-by-bit","title":"Bit By Bit Explained","url":"https://www.youtube.com/@BitByBitExplained404","description":"Kompyuter qurilmalari, texnik xususiyatlar va PC yig‘ish bo‘yicha izohlar.","category":"Dev Tools","tags":["youtube","hardware","pc"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-ertagakech","title":"Ertaga Kech","url":"https://www.youtube.com/@Ertagakech","description":"Sun’iy intellektni o‘rganish va undan foydalanishni boshlashga undovchi kanal.","category":"AI Tools","tags":["youtube","ai","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-samar-badriddinov","title":"Samar Badriddinov","url":"https://www.youtube.com/@SamarBadriddinov","description":"Dasturlash kurslari va IT bo‘yicha o‘quv materiallari.","category":"Learning","tags":["youtube","programming","courses"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-veritasium","title":"Veritasium","url":"https://www.youtube.com/@veritasium","description":"Fan, ta’lim va qiziqarli savollarni tajribalar orqali tushuntiruvchi kanal.","category":"Learning","tags":["youtube","science","education"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-coding2go","title":"Coding2go","url":"https://www.youtube.com/@coding2go","description":"HTML, CSS, JavaScript, React va zamonaviy web dasturlash darslari.","category":"Dev Tools","tags":["youtube","javascript","react"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-akhrorweb","title":"Akhrorweb","url":"https://www.youtube.com/@akhrorweb","description":"O‘zbek tilida HTML, CSS, JavaScript, React, Next.js va TypeScript darslari.","category":"Dev Tools","tags":["youtube","frontend","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-traversy-media","title":"Traversy Media","url":"https://www.youtube.com/@TraversyMedia","description":"Web texnologiyalari, frontend frameworklar va backend dasturlash tutoriallari.","category":"Dev Tools","tags":["youtube","web-development","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-birfoizbilim","title":"Bir Foiz Bilim","url":"https://www.youtube.com/@birfoizbilim","description":"AI texnologiyalarini biznesda qo‘llash va samarali vositalar tahlili.","category":"AI Tools","tags":["youtube","ai","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-hackhunt711","title":"HackHunt711","url":"https://www.youtube.com/@HackHunt711","description":"Kiberxavfsizlik va texnologiyalar bo‘yicha foydali kontent.","category":"Security","tags":["youtube","security","technology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-muhammadjavohir-suratov","title":"Muhammadjavohir Suratov","url":"https://www.youtube.com/@MuhammadjavohirSuratov","description":"HTML, CSS, JavaScript, Git va web dasturlash texnologiyalari darslari.","category":"Dev Tools","tags":["youtube","frontend","javascript"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-saud-abdulwahed","title":"Saud Abdulwahed","url":"https://www.youtube.com/@SaudAbdulwahed","description":"Kiberxavfsizlik, hacking va dasturlash bo‘yicha darslar va maslahatlar.","category":"Security","tags":["youtube","cybersecurity","programming"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"youtube-brocodez","title":"Bro Code","url":"https://www.youtube.com/@BroCodez","description":"Dasturlash bo‘yicha sodda va amaliy bootcamp uslubidagi videolar.","category":"Dev Tools","tags":["youtube","coding","courses"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
-  {"id":"book-alice-wonderland","title":"Alice’s Adventures in Wonderland","url":"https://www.gutenberg.org/ebooks/11","description":"Lyuis Kerrollning tasavvur va sarguzashtlarga boy mashhur klassik asari.","category":"Classic Literature","tags":["book","classic","fantasy"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-great-gatsby","title":"The Great Gatsby","url":"https://www.gutenberg.org/ebooks/64317","description":"Amerika orzusi, boylik va munosabatlar haqida F. Scott Fitzgerald romani.","category":"Classic Literature","tags":["book","classic","novel"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-meditations","title":"Meditations","url":"https://www.gutenberg.org/ebooks/2680","description":"Mark Avreliyning xotirjamlik, intizom va hayot falsafasi haqidagi fikrlari.","category":"Philosophy","tags":["book","philosophy","stoicism"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-republic","title":"The Republic","url":"https://www.gutenberg.org/ebooks/1497","description":"Aflotunning adolat, davlat va ideal jamiyat haqidagi falsafiy dialogi.","category":"Philosophy","tags":["book","philosophy","society"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-origin-species","title":"On the Origin of Species","url":"https://www.gutenberg.org/ebooks/2009","description":"Charlz Darvinning evolyutsiya va tabiiy tanlanish haqidagi ilmiy klassikasi.","category":"Science","tags":["book","science","biology"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-time-machine","title":"The Time Machine","url":"https://www.gutenberg.org/ebooks/35","description":"H. G. Wellsning vaqt bo‘ylab sayohat haqidagi ilmiy-fantastik qissasi.","category":"Science Fiction","tags":["book","sci-fi","wells"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-war-worlds","title":"The War of the Worlds","url":"https://www.gutenberg.org/ebooks/36","description":"Marsliklar bosqini va insoniyat kurashi tasvirlangan mashhur fantastik roman.","category":"Science Fiction","tags":["book","sci-fi","classic"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-principles-economics","title":"Principles of Economics","url":"https://www.gutenberg.org/ebooks/40074","description":"Iqtisodiyot asoslari, bozorlar va moliyaviy qarorlarni tushuntiruvchi o‘quv kitobi.","category":"Business & Economics","tags":["book","economics","business"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-art-war","title":"The Art of War","url":"https://www.gutenberg.org/ebooks/17405","description":"Strategiya, rejalashtirish va qaror qabul qilish haqida Sun Tszining klassik asari.","category":"Business & Economics","tags":["book","strategy","leadership"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-pragmatic-programmer","title":"The Pragmatic Programmer","url":"https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/","description":"Dasturchilar uchun kod sifati, fikrlash va professional odatlar bo‘yicha qo‘llanma.","category":"Programming","tags":["book","programming","software"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-clean-code","title":"Clean Code","url":"https://www.oreilly.com/library/view/clean-code-a/9780136083238/","description":"O‘qilishi oson, test qilinadigan va qo‘llab-quvvatlanadigan kod yozish tamoyillari.","category":"Programming","tags":["book","coding","best-practices"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-selfish-gene","title":"The Selfish Gene","url":"https://www.gutenberg.org/ebooks/67132","description":"Evolyutsiya, genlar va tirik organizmlar xulq-atvorini tushuntiruvchi ilmiy-ommabop kitob.","category":"Learning","tags":["book","biology","science"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-short-history-time","title":"A Brief History of Time","url":"https://www.hawking.org.uk/in-print/a-brief-history-of-time","description":"Koinot, vaqt, qora tuynuklar va fizika haqidagi mashhur ilmiy kitob.","category":"Learning","tags":["book","physics","space"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-how-things-work","title":"How Things Work","url":"https://www.gutenberg.org/ebooks/25576","description":"Kundalik qurilmalar va texnologiyalar qanday ishlashini sodda tilda tushuntiradi.","category":"Learning","tags":["book","technology","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-elements-style","title":"The Elements of Style","url":"https://www.gutenberg.org/ebooks/37134","description":"Aniq, qisqa va tushunarli yozish uchun klassik uslub qo‘llanmasi.","category":"Learning","tags":["book","writing","language"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-psychology-everyday","title":"Psychology and Life","url":"https://www.gutenberg.org/ebooks/4363","description":"Inson fikrlashi, xulqi va kundalik qarorlarini tushunishga yordam beruvchi o‘quv manbasi.","category":"Learning","tags":["book","psychology","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-moon","title":"From the Earth to the Moon","url":"https://www.gutenberg.org/ebooks/18857","description":"Oyga sayohat g‘oyasini ilmiy tasavvur va sarguzasht bilan yoritadigan Jyul Vern asari.","category":"Learning","tags":["book","space","adventure"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-wealth-nations","title":"The Wealth of Nations","url":"https://www.gutenberg.org/ebooks/3300","description":"Mehnat, bozor va iqtisodiy taraqqiyot asoslarini tushuntiruvchi klassik asar.","category":"Learning","tags":["book","economics","society"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-elements","title":"The Elements","url":"https://www.gutenberg.org/ebooks/21076","description":"Geometriya va matematik fikrlash asoslarini o‘rganish uchun tarixiy manba.","category":"Learning","tags":["book","math","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-enchiridion","title":"The Enchiridion","url":"https://www.gutenberg.org/ebooks/45109","description":"Stoik falsafa, o‘zini boshqarish va xotirjam yashash haqidagi qisqa qo‘llanma.","category":"Learning","tags":["book","philosophy","mindset"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-autobiography-franklin","title":"The Autobiography of Benjamin Franklin","url":"https://www.gutenberg.org/ebooks/20203","description":"Benjamin Franklinning hayoti, o‘qishi va mehnat tajribasi haqidagi avtobiografiyasi.","category":"Learning","tags":["book","biography","self-development"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-mythology","title":"Bulfinch’s Mythology","url":"https://www.gutenberg.org/ebooks/4927","description":"Yunon, Rim va boshqa qadimgi xalqlar afsonalari hamda qahramonlari to‘plami.","category":"Learning","tags":["book","mythology","history"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-world-facts","title":"The World Factbook","url":"https://www.cia.gov/the-world-factbook/","description":"Dunyo mamlakatlari, geografiya, aholi va iqtisodiy ko‘rsatkichlar haqida ma’lumotnoma.","category":"Learning","tags":["book","geography","reference"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-principia","title":"Philosophiæ Naturalis Principia Mathematica","url":"https://www.gutenberg.org/ebooks/28233","description":"Nyutonning klassik mexanika va gravitatsiya qonunlariga bag‘ishlangan ilmiy asari.","category":"Learning","tags":["book","physics","science"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-scientific-method","title":"The Scientific Method","url":"https://www.gutenberg.org/ebooks/16879","description":"Kuzatish, tajriba va dalil asosida ilmiy fikrlash tamoyillarini tushuntiruvchi manba.","category":"Learning","tags":["book","science","research"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-art-of-war-learning","title":"The Art of War — Study Edition","url":"https://www.gutenberg.org/ebooks/17405","description":"Strategik fikrlash, reja tuzish va vaziyatni tahlil qilish bo‘yicha o‘quv nashri.","category":"Learning","tags":["book","strategy","learning"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-upanishads","title":"The Upanishads","url":"https://www.gutenberg.org/ebooks/3283","description":"Sharq falsafasi, ong va insonning ichki dunyosi haqida qadimiy ta’limotlar.","category":"Learning","tags":["book","philosophy","wisdom"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
-  {"id":"book-essays-emerson","title":"Essays by Ralph Waldo Emerson","url":"https://www.gutenberg.org/ebooks/2944","description":"Mustaqil fikrlash, tabiat va shaxsiy rivojlanish haqidagi falsafiy esselar.","category":"Learning","tags":["book","essays","self-development"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"}
+  {
+    "id": "youtube-sajjaad-khader",
+    "title": "Sajjaad Khader",
+    "url": "https://www.youtube.com/@SajjaadKhader",
+    "description": "Texnologiyaga kirish, IT karyera va katta kompaniyalarda ishlash bo‘yicha maslahatlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "career",
+      "tech"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-bart-slodyczka",
+    "title": "Bart Slodyczka",
+    "url": "https://www.youtube.com/@BartSlodyczka",
+    "description": "AI vositalari va modellari bo‘yicha amaliy qo‘llanmalar va yangiliklar.",
+    "category": "AI Tools",
+    "tags": [
+      "youtube",
+      "ai",
+      "tutorials"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-xqcow",
+    "title": "xQcOW",
+    "url": "https://www.youtube.com/@xQcOW",
+    "description": "xQc strimlaridan gameplay, reaksiyalar va ko‘ngilochar lavhalar.",
+    "category": "Entertainment",
+    "tags": [
+      "youtube",
+      "stream",
+      "gaming"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-driftwood-intelligence",
+    "title": "Driftwood Intelligence",
+    "url": "https://www.youtube.com/@DriftwoodIntelligence",
+    "description": "Texnologiya va biznes voqealarini, ayniqsa Xitoy bozorini tahlil qiluvchi kanal.",
+    "category": "Marketing",
+    "tags": [
+      "youtube",
+      "technology",
+      "business"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-azizrakhimov",
+    "title": "Aziz Rakhimov",
+    "url": "https://www.youtube.com/@azizrakhimov",
+    "description": "Kitoblardan parchalar, iqtiboslar va podkast suhbatlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "books",
+      "podcast"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-qizilchiziq",
+    "title": "Qizil Chiziq",
+    "url": "https://www.youtube.com/@qizil%C3%A7iziq",
+    "description": "Fan, psixologiya va sotsiologiya mavzulariga sodda ilmiy izohlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "science",
+      "psychology"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-codingkoalaa",
+    "title": "The Coding Koala",
+    "url": "https://www.youtube.com/@thecodingkoalaa",
+    "description": "Computer science, dasturlash va texnologik biznes haqida videolar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "coding",
+      "software"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-linus-tech-tips",
+    "title": "Linus Tech Tips",
+    "url": "https://www.youtube.com/@LinusTechTips",
+    "description": "Iste’molchi texnologiyalari, qurilmalar va texnika sharhlari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "hardware",
+      "reviews"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-stefan-mischook",
+    "title": "Stefan Mischook",
+    "url": "https://www.youtube.com/@StefanMischook",
+    "description": "Web dasturlash, tadbirkorlik va texnologik ta’lim bo‘yicha maslahatlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "web-development",
+      "business"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-islomuz",
+    "title": "Islom.uz",
+    "url": "https://www.youtube.com/@islomuz",
+    "description": "Islom.uz portalining rasmiy islomiy ma’rifat va diniy ta’lim kanali.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "islam",
+      "education"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-codewithyousaf",
+    "title": "Code With Yousaf",
+    "url": "https://www.youtube.com/@codewithyousaf",
+    "description": "React, Node.js, MERN va AI coding vositalari bilan amaliy loyihalar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "react",
+      "ai-coding"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-theprimetimeagen",
+    "title": "ThePrimeTimeagen",
+    "url": "https://www.youtube.com/@ThePrimeTimeagen",
+    "description": "Dasturlash, dasturchilar hayoti va strimlardan texnologik lavhalar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "programming",
+      "stream"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-bekolimjon",
+    "title": "Bek Olimjon",
+    "url": "https://www.youtube.com/@bekolimjon",
+    "description": "O‘zbek tilida ilm, oftalmologiya va foydali suhbatlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "uzbek",
+      "science"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-azim",
+    "title": "Azim",
+    "url": "https://www.youtube.com/@azim",
+    "description": "Dasturchi hayoti va dasturlash tajribalariga oid hikoyalar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "developer",
+      "stories"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-bart-localai",
+    "title": "Bart Explains Local AI",
+    "url": "https://www.youtube.com/@bartexplainslocalai",
+    "description": "Uy sharoitida local AI modellarini ishga tushirish bo‘yicha darslar.",
+    "category": "AI Tools",
+    "tags": [
+      "youtube",
+      "local-ai",
+      "tutorials"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-fnnhq",
+    "title": "FNN HQ",
+    "url": "https://www.youtube.com/@fnnhq",
+    "description": "Fintech yangiliklarini tahlil qiluvchi qisqa brifinglar.",
+    "category": "Marketing",
+    "tags": [
+      "youtube",
+      "fintech",
+      "news"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-changelog",
+    "title": "The Changelog",
+    "url": "https://www.youtube.com/@Changelog",
+    "description": "Open source, dasturlash, AI va web haqida developer podkastlari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "podcast",
+      "opensource"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-kaiexplains",
+    "title": "Kai Explains",
+    "url": "https://www.youtube.com/@kaiexplainsYT",
+    "description": "AI yangiliklari, vositalari va sun’iy intellekt trendlari.",
+    "category": "AI Tools",
+    "tags": [
+      "youtube",
+      "ai",
+      "news"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-hnasr",
+    "title": "Hussein Nasser",
+    "url": "https://www.youtube.com/@hnasr",
+    "description": "Software engineering, backend va amaliy kod misollari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "backend",
+      "engineering"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-ulugbek-samigjonov",
+    "title": "Ulugbek Samigjonov",
+    "url": "https://www.youtube.com/@UlugbekSamigjonov",
+    "description": "Web dasturlash kurslari, amaliy mashqlar va IT karyera yo‘li.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "web-development",
+      "uzbek"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-lex-fridman",
+    "title": "Lex Fridman Podcast",
+    "url": "https://www.youtube.com/@lexfridman",
+    "description": "Texnologiya, fan, AI va insoniyat kelajagi haqida podkastlar.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "podcast",
+      "technology"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-syntaxfm",
+    "title": "Syntax",
+    "url": "https://www.youtube.com/@syntaxfm",
+    "description": "Frontend, full-stack va AI engineering haqida developer podkasti.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "javascript",
+      "podcast"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-learn-english-tv",
+    "title": "Learn English With TV Series",
+    "url": "https://www.youtube.com/@LearnEnglishWithTVSeries",
+    "description": "Serial va filmlar orqali real ingliz tili, talaffuz va lug‘at darslari.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "english",
+      "language"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-english-with-lucy",
+    "title": "English with Lucy",
+    "url": "https://www.youtube.com/@EnglishwithLucy",
+    "description": "B1–C2 o‘quvchilar uchun ingliz tili, grammatika va talaffuz darslari.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "english",
+      "grammar"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-beyond-coding",
+    "title": "Beyond Coding",
+    "url": "https://www.youtube.com/@BeyondCoding",
+    "description": "Dasturchilar uchun texnik mahorat, AI, product fikrlash va karyera.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "career",
+      "software"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-11fs",
+    "title": "11:FS",
+    "url": "https://www.youtube.com/@11FS",
+    "description": "Fintech, bank, to‘lovlar va moliyaviy texnologiyalar haqidagi ko‘rsatuvlar.",
+    "category": "Marketing",
+    "tags": [
+      "youtube",
+      "fintech",
+      "banking"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-engvid-ronnie",
+    "title": "engVid: Ronnie",
+    "url": "https://www.youtube.com/@engvidRonnie",
+    "description": "Ingliz tili talaffuzi, grammatika, lug‘at va kundalik iboralar darslari.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "english",
+      "lessons"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-ycombinator",
+    "title": "Y Combinator",
+    "url": "https://www.youtube.com/@ycombinator",
+    "description": "Startap maslahatlari, founder hikoyalari, investitsiya va texnologik biznes.",
+    "category": "Marketing",
+    "tags": [
+      "youtube",
+      "startup",
+      "business"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-london-fintech",
+    "title": "The London FinTech Podcast",
+    "url": "https://www.youtube.com/@TheLondonFintechPodcast",
+    "description": "Fintech va moliyaviy xizmatlar kelajagi haqida mutaxassislar podkasti.",
+    "category": "Marketing",
+    "tags": [
+      "youtube",
+      "fintech",
+      "podcast"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-realsoft-uz",
+    "title": "RealSoft Uz",
+    "url": "https://www.youtube.com/@RealSoftUz",
+    "description": "O‘zbekiston IT kompaniyasining dasturiy mahsulotlari va texnologiya yangiliklari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "uzbekistan",
+      "software"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-developer-voices",
+    "title": "Developer Voices",
+    "url": "https://www.youtube.com/@DeveloperVoices",
+    "description": "Dasturchilar va texnik yetakchilar bilan software kelajagi haqida suhbatlar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "developers",
+      "podcast"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-bit-by-bit",
+    "title": "Bit By Bit Explained",
+    "url": "https://www.youtube.com/@BitByBitExplained404",
+    "description": "Kompyuter qurilmalari, texnik xususiyatlar va PC yig‘ish bo‘yicha izohlar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "hardware",
+      "pc"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-ertagakech",
+    "title": "Ertaga Kech",
+    "url": "https://www.youtube.com/@Ertagakech",
+    "description": "Sun’iy intellektni o‘rganish va undan foydalanishni boshlashga undovchi kanal.",
+    "category": "AI Tools",
+    "tags": [
+      "youtube",
+      "ai",
+      "uzbek"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-samar-badriddinov",
+    "title": "Samar Badriddinov",
+    "url": "https://www.youtube.com/@SamarBadriddinov",
+    "description": "Dasturlash kurslari va IT bo‘yicha o‘quv materiallari.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "programming",
+      "courses"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-veritasium",
+    "title": "Veritasium",
+    "url": "https://www.youtube.com/@veritasium",
+    "description": "Fan, ta’lim va qiziqarli savollarni tajribalar orqali tushuntiruvchi kanal.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "science",
+      "education"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-coding2go",
+    "title": "Coding2go",
+    "url": "https://www.youtube.com/@coding2go",
+    "description": "HTML, CSS, JavaScript, React va zamonaviy web dasturlash darslari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "javascript",
+      "react"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-akhrorweb",
+    "title": "Akhrorweb",
+    "url": "https://www.youtube.com/@akhrorweb",
+    "description": "O‘zbek tilida HTML, CSS, JavaScript, React, Next.js va TypeScript darslari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "frontend",
+      "uzbek"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-traversy-media",
+    "title": "Traversy Media",
+    "url": "https://www.youtube.com/@TraversyMedia",
+    "description": "Web texnologiyalari, frontend frameworklar va backend dasturlash tutoriallari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "web-development",
+      "tutorials"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-birfoizbilim",
+    "title": "Bir Foiz Bilim",
+    "url": "https://www.youtube.com/@birfoizbilim",
+    "description": "AI texnologiyalarini biznesda qo‘llash va samarali vositalar tahlili.",
+    "category": "AI Tools",
+    "tags": [
+      "youtube",
+      "ai",
+      "business"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-hackhunt711",
+    "title": "HackHunt711",
+    "url": "https://www.youtube.com/@HackHunt711",
+    "description": "Kiberxavfsizlik va texnologiyalar bo‘yicha foydali kontent.",
+    "category": "Security",
+    "tags": [
+      "youtube",
+      "security",
+      "technology"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-muhammadjavohir-suratov",
+    "title": "Muhammadjavohir Suratov",
+    "url": "https://www.youtube.com/@MuhammadjavohirSuratov",
+    "description": "HTML, CSS, JavaScript, Git va web dasturlash texnologiyalari darslari.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "frontend",
+      "javascript"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-saud-abdulwahed",
+    "title": "Saud Abdulwahed",
+    "url": "https://www.youtube.com/@SaudAbdulwahed",
+    "description": "Kiberxavfsizlik, hacking va dasturlash bo‘yicha darslar va maslahatlar.",
+    "category": "Security",
+    "tags": [
+      "youtube",
+      "cybersecurity",
+      "programming"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-brocodez",
+    "title": "Bro Code",
+    "url": "https://www.youtube.com/@BroCodez",
+    "description": "Dasturlash bo‘yicha sodda va amaliy bootcamp uslubidagi videolar.",
+    "category": "Dev Tools",
+    "tags": [
+      "youtube",
+      "coding",
+      "courses"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "book-local-atomic-habits",
+    "title": "Atomic Habits",
+    "url": "/books/atomic-habits/book.pdf",
+    "description": "Kichik, izchil odatlar orqali katta va barqaror natijalarga erishish usullarini tushuntiradi.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "james clear"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/atomic-habits/cover.jpg",
+    "pdf": "/books/atomic-habits/book.pdf",
+    "author": "James Clear",
+    "year": 2018
+  },
+  {
+    "id": "book-local-cant-hurt-me",
+    "title": "Can’t Hurt Me",
+    "url": "/books/cant-hurt-me/book.pdf",
+    "description": "Qiyinchiliklarni yengish, iroda va ruhiy chidamlilikni kuchaytirish haqidagi shaxsiy tajriba.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "david goggins"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/cant-hurt-me/cover.jpg",
+    "author": "David Goggins",
+    "year": 2018
+  },
+  {
+    "id": "book-local-deep-work",
+    "title": "Deep Work",
+    "url": "/books/deep-work/book.pdf",
+    "description": "Diqqatni chalg‘itmasdan chuqur ishlash va murakkab vazifalarni samarali bajarish metodlari.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "cal newport"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/deep-work/cover.jpg",
+    "author": "Cal Newport",
+    "year": 2016
+  },
+  {
+    "id": "book-local-dinimizni-organamiz",
+    "title": "Dinimizni o‘rganamiz",
+    "url": "/books/dinimizni-organamiz/book.pdf",
+    "description": "Islom asoslari, ibodat va kundalik hayotdagi diniy bilimlarni sodda tilda tushuntiradi.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "education"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/dinimizni-organamiz/cover.jpg",
+    "author": "Muhammad Sodiq Muhammad Yusuf",
+    "year": 2010
+  },
+  {
+    "id": "book-local-educated",
+    "title": "Educated",
+    "url": "/books/educated/book.pdf",
+    "description": "Ta’lim, oilaviy muhit va o‘zligini izlash orqali insonning o‘zgarishi haqida avtobiografik hikoya.",
+    "category": "Biography",
+    "tags": [
+      "book",
+      "tara westover"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/educated/cover.jpg",
+    "author": "Tara Westover",
+    "year": 2018
+  },
+  {
+    "id": "book-local-fotimaning-bolasi",
+    "title": "Fotimaning bolasi",
+    "url": "/books/fotimaning-bolasi/book.pdf",
+    "description": "Insoniy munosabatlar, mehr va hayot sinovlarini yorituvchi o‘zbek adabiy asari.",
+    "category": "Classic Literature",
+    "tags": [
+      "book",
+      "novel"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/fotimaning-bolasi/cover.png",
+    "author": "O‘tkir Hoshimov",
+    "year": 1980
+  },
+  {
+    "id": "book-local-iymon-kitobi",
+    "title": "Iymon kitobi",
+    "url": "/books/iymon-kitobi/book.pdf",
+    "description": "Iymon, axloq va ma’naviy tarbiya haqida o‘ylashga undaydigan diniy manba.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "islam"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/iymon-kitobi/cover.png",
+    "author": "Imam al-Bukhari",
+    "year": 2010
+  },
+  {
+    "id": "book-local-mans-search-for-meaning",
+    "title": "Man’s Search for Meaning",
+    "url": "/books/mans-search-for-meaning/book.pdf",
+    "description": "Og‘ir sinovlar ichida ma’no topish va inson ruhining bardoshliligi haqida psixologik asar.",
+    "category": "Psychology",
+    "tags": [
+      "book",
+      "viktor frankl"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/mans-search-for-meaning/cover.jpeg",
+    "author": "Viktor E. Frankl",
+    "year": 1946
+  },
+  {
+    "id": "book-local-mukammal-saodat-yoli",
+    "title": "Mukammal saodat yo‘li",
+    "url": "/books/mukammal-saodat-yoli/book.pdf",
+    "description": "Baxtli hayot, yaxshi xulq va ma’naviy kamolotga eltuvchi amaliy nasihatlar to‘plami.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "wisdom"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/mukammal-saodat-yoli/cover.jpg",
+    "author": "Abdulla Qodiriy",
+    "year": 2015
+  },
+  {
+    "id": "book-local-tasodifga-aldanganlar",
+    "title": "Tasodifga aldanganlar",
+    "url": "/books/tasodifga-aldanganlar/book.pdf",
+    "description": "Tasodif, noaniqlik va kutilmagan voqealar qarorlarimizga qanday ta’sir qilishini tahlil qiladi.",
+    "category": "Psychology",
+    "tags": [
+      "book",
+      "nassim taleb"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/tasodifga-aldanganlar/cover.jpeg",
+    "author": "Nassim Nicholas Taleb",
+    "year": 2007
+  },
+  {
+    "id": "book-local-48-laws-of-power",
+    "title": "The 48 Laws of Power",
+    "url": "/books/48-laws-of-power/book.pdf",
+    "description": "Strategiya, ta’sir va insonlar bilan munosabatlardagi kuch dinamikalarini tahlil qiluvchi kitob.",
+    "category": "Business & Economics",
+    "tags": [
+      "book",
+      "robert greene"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/48-laws-of-power/cover.png",
+    "pdf": "/books/48-laws-of-power/book.pdf",
+    "audio": "/books/48-laws-of-power/audio.opus",
+    "author": "Robert Greene",
+    "year": 1998
+  },
+  {
+    "id": "book-local-psychology-of-money",
+    "title": "The Psychology of Money",
+    "url": "/books/psychology-of-money/book.pdf",
+    "description": "Pulga munosabat, tejash, investitsiya va moliyaviy qarorlarning psixologik tomonlarini tushuntiradi.",
+    "category": "Business & Economics",
+    "tags": [
+      "book",
+      "morgan housel"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/psychology-of-money/cover.jpg",
+    "author": "Morgan Housel",
+    "year": 2020
+  },
+  {
+    "id": "book-local-vasatiya-hayot-yoli",
+    "title": "Vasatiya — hayot yo‘li",
+    "url": "/books/vasatiya-hayot-yoli/book.pdf",
+    "description": "Dinda me’yor, muvozanat va kundalik hayotda to‘g‘ri yo‘l tutish haqida ma’rifiy qo‘llanma.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "education"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "cover": "/books/vasatiya-hayot-yoli/cover.jpg",
+    "author": "Muhammad Sodiq Muhammad Yusuf",
+    "year": 2012
+  },
+  {
+    "id": "book-local-1984",
+    "title": "1984",
+    "url": "https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg",
+    "description": "Totalitar jamiyat va erkin fikr haqida distopik roman.",
+    "category": "Classic Literature",
+    "tags": [
+      "book",
+      "classic literature",
+      "george orwell"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "George Orwell",
+    "cover": "/books/1984/cover.jpg"
+  },
+  {
+    "id": "book-local-make-time",
+    "title": "Make Time",
+    "url": "https://covers.openlibrary.org/b/isbn/9780525522232-M.jpg",
+    "description": "Vaqtni boshqarish va kunni muhim ishlar uchun qayta tashkil qilish usullari.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "learning",
+      "jake knapp, john zeratsky"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Jake Knapp, John Zeratsky",
+    "cover": "/books/make-time/cover.jpeg"
+  },
+  {
+    "id": "book-local-meditasiyalar",
+    "title": "Meditasiyalar",
+    "url": "https://covers.openlibrary.org/b/isbn/9780141395867-M.jpg",
+    "description": "Stoik falsafa, xotirjamlik va o‘zini boshqarish haqidagi fikrlar.",
+    "category": "Philosophy",
+    "tags": [
+      "book",
+      "philosophy",
+      "mark avreliy"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Mark Avreliy",
+    "cover": "/books/meditations/cover.png"
+  },
+  {
+    "id": "book-local-qanday-qilib-do-st-orttirish-va-odamlarga-ta-sir-o-tkazish",
+    "title": "Qanday qilib do‘st orttirish va odamlarga ta’sir o‘tkazish",
+    "url": "https://covers.openlibrary.org/b/isbn/9780671027032-M.jpg",
+    "description": "Muloqot, do‘stlik va insonlar bilan yaxshi munosabat qurish bo‘yicha qo‘llanma.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "learning",
+      "deyl karnegi"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Deyl Karnegi",
+    "cover": "https://covers.openlibrary.org/b/isbn/9780671027032-M.jpg"
+  },
+  {
+    "id": "book-local-the-almanack-of-naval-ravikant",
+    "title": "The Almanack of Naval Ravikant",
+    "url": "https://covers.openlibrary.org/b/isbn/9781544526231-M.jpg",
+    "description": "Boylik, qarorlar va xotirjam hayot haqidagi Naval Ravikant g‘oyalari.",
+    "category": "Business & Economics",
+    "tags": [
+      "book",
+      "business & economics",
+      "eric jorgenson"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Eric Jorgenson",
+    "cover": "/books/the-almanack-of-naval-ravikant/cover.jpg"
+  },
+  {
+    "id": "book-local-savdogarlar-ustozi",
+    "title": "Savdogarlar Ustozi",
+    "url": "https://covers.openlibrary.org/b/isbn/9789943000000-M.jpg",
+    "description": "Savdo odobi, halollik va tadbirkorlik axloqi haqida ma’rifiy kitob.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "religion",
+      "abdulloh ibn muborak"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Abdulloh ibn Muborak",
+    "cover": "/books/savdogarlar-ustozi/cover.jpg",
+    "audio": "/books/savdogarlar-ustozi/audio.mp3",
+    "pdf": "/books/savdogarlar-ustozi/book.pdf"
+  },
+  {
+    "id": "book-local-madaminbek-qonli-gullar-vodiysi",
+    "title": "Madaminbek: Qonli gullar vodiysi",
+    "url": "https://covers.openlibrary.org/b/isbn/9789943000001-M.jpg",
+    "description": "Madaminbek hayoti va tarixiy davr voqealarini yorituvchi asar.",
+    "category": "History",
+    "tags": [
+      "book",
+      "history",
+      "baxtiyor abdug‘afur"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Baxtiyor Abdug‘afur",
+    "cover": "/books/madaminbek-qonli-gullar-vodiysi/cover.png"
+  },
+  {
+    "id": "book-local-tazkirat-ul-avliyo",
+    "title": "Tazkirat ul-avliyo",
+    "url": "https://covers.openlibrary.org/b/isbn/9780140445641-M.jpg",
+    "description": "Mashhur avliyolar hayoti va ibratli hikoyalar jamlangan mumtoz asar.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "religion",
+      "farididdin attor"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Farididdin Attor",
+    "cover": "/books/tazkirat-ul-avliyo/cover.jpg"
+  },
+  {
+    "id": "book-local-diniy-ilmlarni-o-rganish",
+    "title": "Diniy ilmlarni o‘rganish",
+    "url": "https://covers.openlibrary.org/b/isbn/9789943000002-M.jpg",
+    "description": "Diniy bilimlarni bosqichma-bosqich o‘rganish uchun sodda qo‘llanma.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "religion",
+      "abdulaziz mansur"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Abdulaziz Mansur",
+    "cover": "/books/diniy-ilmlarni-organish/cover.png"
+  },
+  {
+    "id": "book-local-tafsiri-hilol",
+    "title": "Tafsiri Hilol",
+    "url": "https://covers.openlibrary.org/b/isbn/9789943000003-M.jpg",
+    "description": "Qur’on oyatlarining o‘zbek tilidagi keng qamrovli tafsiri.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "religion",
+      "shayx muhammad sodiq muhammad yusuf"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Shayx Muhammad Sodiq Muhammad Yusuf",
+    "cover": "/books/tafsiri-hilol/cover.jpg"
+  },
+  {
+    "id": "book-local-hadis-va-hayot",
+    "title": "Hadis va Hayot",
+    "url": "https://covers.openlibrary.org/b/isbn/9789943000004-M.jpg",
+    "description": "Hadislar mazmuni va ularning kundalik hayotdagi amaliy sharhi.",
+    "category": "Religion",
+    "tags": [
+      "book",
+      "religion",
+      "shayx muhammad sodiq muhammad yusuf"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-27T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Shayx Muhammad Sodiq Muhammad Yusuf",
+    "cover": "/books/hadis-va-hayot/cover.jpg"
+  }
 ]

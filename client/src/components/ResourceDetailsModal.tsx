@@ -1,4 +1,4 @@
-import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2 } from 'lucide-react';
+import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2, Headphones, FileText } from 'lucide-react';
 import { ResourceTags } from './ResourceTags';
 import { categoryStyle } from '../resourceColors';
 import { ResourceIcon } from './ResourceIcon';
@@ -18,18 +18,28 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
       <div className="details-meta">
         <span className="details-type"><ResourceIcon type={resource.resourceType} size={20}/>{resourceTypeLabel(resource.resourceType)}</span>
         <span className="details-category" style={categoryStyle(resource.category)}><Tag size={15}/>{resource.category}</span>
-        <span className="details-domain"><Globe size={16}/>{new URL(resource.url).host}</span>
+        <span className="details-domain"><Globe size={16}/>{(() => { try { return new URL(resource.url, window.location.origin).host; } catch { return 'Local file'; } })()}</span>
       </div>
       <section className="details-description" aria-label="Resurs haqida">
-        <h3>Resurs haqida</h3>
+        <h3>{resource.resourceType === 'book' ? 'Kitob haqida' : 'Resurs haqida'}</h3>
         <p>{resource.description}</p>
       </section>
       {resource.tags.length > 0 && <ResourceTags tags={resource.tags} className="details-tags"/>}
+      {resource.resourceType === 'book' && <section className="book-media-actions" aria-label="Kitob fayllari">
+        {resource.cover && <img src={resource.cover} alt={`${resource.title} cover`} className="book-modal-cover"/>}
+        <div className="book-media-buttons">
+          {(resource.author || resource.year) && <p className="book-byline">{resource.author}{resource.author && resource.year && ' · '}{resource.year}</p>}
+          <div className="book-file-status"><span className={resource.pdf ? 'available' : ''}><FileText size={14}/> PDF {resource.pdf ? 'mavjud' : 'yo‘q'}</span><span className={resource.audio ? 'available' : ''}><Headphones size={14}/> Audio {resource.audio ? 'mavjud' : 'yo‘q'}</span></div>
+          {resource.pdf && <div className="book-file-actions"><a className="primary" href={resource.pdf} target="_blank" rel="noopener noreferrer"><FileText size={17}/> O‘qishni boshlash</a><a className="secondary" href={resource.pdf} download><FileText size={16}/> PDF yuklash</a></div>}
+          {resource.audio && <div className="book-audio"><Headphones size={17}/><span>Audio kitob</span><audio controls preload="metadata" src={resource.audio}/></div>}
+          {!resource.pdf && !resource.audio && <p className="subtle">Bu kitob uchun hozircha PDF yoki audio fayl qo‘shilmagan.</p>}
+        </div>
+      </section>}
       <div className="details-url"><span>Havola</span><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.url}</a></div>
       {writable && <div className="details-management" aria-label="Resursni boshqarish"><button className="secondary" disabled={busy} onClick={() => edit(resource)}><Pencil size={16}/>Tahrirlash</button><button className="secondary danger" disabled={busy} onClick={() => remove(resource)}><Trash2 size={16}/>O‘chirish</button></div>}
       <footer className="details-actions">
         <button className="secondary" onClick={() => copy(resource.url)}><Copy size={17}/>Havolani nusxalash</button>
-        <a className="primary" href={resource.url} target="_blank" rel="noopener noreferrer">{resource.resourceType === 'github' ? 'Repozitoriyga o‘tish' : resource.resourceType === 'book' ? 'Kitobni ochish' : resource.resourceType === 'movie' ? 'Filmni ochish' : resource.resourceType === 'youtube' ? 'YouTube’da ochish' : resource.resourceType === 'telegram' ? 'Telegram’da ochish' : 'Saytga o‘tish'}<ArrowUpRight size={20}/></a>
+        {resource.resourceType !== 'book' && <a className="primary" href={resource.url} target="_blank" rel="noopener noreferrer">{resource.resourceType === 'github' ? 'Repozitoriyga o‘tish' : resource.resourceType === 'movie' ? 'Filmni ochish' : resource.resourceType === 'youtube' ? 'YouTube’da ochish' : resource.resourceType === 'telegram' ? 'Telegram’da ochish' : 'Saytga o‘tish'}<ArrowUpRight size={20}/></a>}
       </footer>
     </Dialog>
   );

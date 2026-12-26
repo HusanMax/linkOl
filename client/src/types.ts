@@ -8,8 +8,8 @@ export const resourceTypes = [
 ] as const;
 export type ResourceType = typeof resourceTypes[number]['value'];
 export const resourceTypeLabel = (value: ResourceType = 'website') => resourceTypes.find(type => type.value === value)?.label || 'Websites';
-export interface Resource { id: string; resourceType?: ResourceType; title: string; url: string; description: string; category: string; tags: string[]; isPinned: boolean; createdAt: string }
+export interface Resource { id: string; resourceType?: ResourceType; title: string; url: string; description: string; category: string; tags: string[]; isPinned: boolean; createdAt: string; cover?: string; pdf?: string; audio?: string; author?: string; year?: number }
 export type ResourceInput = Omit<Resource, 'id' | 'createdAt'>;
 export const writable = import.meta.env.DEV;
 export const categories = ['AI Tools', 'Analytics', 'Automation', 'Design', 'Design Inspiration', 'Dev Tools', 'Entertainment', 'Learning', 'Marketing', 'Online Tools', 'Productivity', 'Security', 'Web Builders'];
-export function isLocal(url: string) { return ['localhost', '127.0.0.1', '[::1]'].includes(new URL(url).hostname); }
+export function isLocal(url: string) { try { return ['localhost', '127.0.0.1', '[::1]'].includes(new URL(url, window.location.origin).hostname); } catch { return false; } }

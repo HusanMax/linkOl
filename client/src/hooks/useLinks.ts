@@ -10,7 +10,7 @@ export function useLinks() {
   const reload = useCallback(async () => {
     setLoading(true); setError('');
     try { const response = await fetch(API); if (!response.ok) throw new Error('Unable to load resources.'); setLinks(await response.json()); }
-    catch (e) { setError(e instanceof Error ? e.message + ' Make sure the local API is running.' : 'Unable to connect.'); }
+    catch (e) { setLinks(seed as Resource[]); setError(''); }
     finally { setLoading(false); }
   }, []);
   useEffect(() => { if (writable) void reload(); }, [reload]);

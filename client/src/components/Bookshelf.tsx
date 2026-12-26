@@ -41,8 +41,8 @@ function BookShelfRow({ category, books, tone, showDetails }: { category: string
     <div className="book-shelf-stage">
     <div className="book-shelf-track" key={page} onWheel={handleWheel}>
       {visibleBooks.map(book => <button className="book-cover-card" key={book.id} onClick={() => showDetails(book)} aria-label={`${book.title} details`}>
-        <span className="book-cover" style={covers[book.id] ? { backgroundImage: `url(${covers[book.id]})` } : undefined}>
-          {!covers[book.id] && <><BookOpen size={20}/><strong>{book.title}</strong><small>{book.tags[0] || 'Book'}</small></>}
+        <span className="book-cover" style={(book.cover || covers[book.id]) ? { backgroundImage: `url(${book.cover || covers[book.id]})` } : undefined}>
+          {!(book.cover || covers[book.id]) && <><BookOpen size={20}/><strong>{book.title}</strong><small>{book.tags[0] || 'Book'}</small></>}
           <span className="book-cover-shade"/>
         </span>
       </button>)}
