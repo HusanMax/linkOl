@@ -1,0 +1,11 @@
+node_modules/
+client/dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.tmp
+.vercel/
+*.log
+.DS_Store
+coverage/

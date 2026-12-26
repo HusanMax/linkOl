@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "learn-anything",
+    "title": "Learn Anything",
+    "url": "https://learn-anything.xyz/",
+    "description": "Turli mavzularni o‘rganish uchun bilimlar xaritasi. Saralangan manbalarni topish, mavzular orasidagi bog‘lanishlarni ko‘rish va keyingi o‘rganish yo‘nalishini tanlashga yordam beradi.",
+    "category": "Learning",
+    "tags": [
+      "talim",
+      "bilim",
+      "learning"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "powerfulai",
+    "title": "PowerfulAI.tools",
+    "url": "https://www.powerfulai.tools/",
+    "description": "Ishingizga mos sun’iy intellekt vositalarini topish uchun katalog. Matn, rasm, video, dasturlash va unumdorlik yo‘nalishlaridagi vositalarni kategoriyalar bo‘yicha ko‘rib chiqish mumkin.",
+    "category": "AI Tools",
+    "tags": [
+      "ai",
+      "katalog",
+      "productivity"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "tinywow",
+    "title": "TinyWow",
+    "url": "https://tinywow.com/",
+    "description": "PDF, rasm, video va fayllar bilan ishlash uchun onlayn vositalar to‘plami. PDF birlashtirish va o‘girish, rasmlarni tahrirlash, videoni siqish va AI yordamida matn yozish imkoniyatlarini jamlaydi.",
+    "category": "Online Tools",
+    "tags": [
+      "pdf",
+      "rasm",
+      "video",
+      "fayllar"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "ideal-house",
+    "title": "Ideal House",
+    "url": "https://ideal.house/",
+    "description": "Uy va interyer dizayni uchun sun’iy intellekt platformasi. Xonalarni qayta bezash, mebellarni almashtirish, tashqi ko‘rinish va landshaft g‘oyalarini tasvirlarda sinab ko‘rishga yordam beradi.",
+    "category": "Design",
+    "tags": [
+      "ai",
+      "interyer",
+      "uy",
+      "dizayn"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "youlearn",
+    "title": "YouLearn AI",
+    "url": "https://www.youlearn.ai/",
+    "description": "PDF hujjatlar, YouTube videolari va yozib olingan ma’ruzalarni o‘rganishga yordam beruvchi AI repetitor. O‘quv materiallari asosida savol-javob qilish, konspektlar va bilimni sinash uchun testlar tayyorlash imkonini beradi.",
+    "category": "Learning",
+    "tags": [
+      "ai",
+      "talim",
+      "pdf",
+      "video"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "ifixit",
+    "title": "iFixit",
+    "url": "https://www.ifixit.com/",
+    "description": "Telefon, kompyuter va boshqa qurilmalarni ta’mirlash bo‘yicha bosqichma-bosqich qo‘llanmalar platformasi. Qurilmalarni qismlarga ajratish materiallari, hamjamiyat savol-javoblari hamda ehtiyot qismlar va asboblar do‘konini birlashtiradi.",
+    "category": "Learning",
+    "tags": [
+      "tamirlash",
+      "qurilmalar",
+      "qollanma"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "donkey",
+    "title": "Donkey",
+    "url": "https://www.donkey.to/",
+    "description": "Film va seriallarni nomi yoki janri bo‘yicha qidirish va ko‘rib chiqish platformasi. Mashhur, yangi va yuqori baholangan kontent bo‘limlari mavjud; saytning ma’lumotiga ko‘ra, media uchinchi tomon xizmatlari orqali taqdim etiladi.",
+    "category": "Entertainment",
+    "tags": [
+      "kino",
+      "serial",
+      "video"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "quickref",
+    "title": "QuickRef.ME",
+    "url": "https://quickref.me/",
+    "description": "Dasturlash tillari, terminal buyruqlari, ma’lumotlar bazalari va klaviatura yorliqlari uchun qisqa eslatmalar kutubxonasi. Python, JavaScript, Git, Docker va boshqa texnologiyalar sintaksisini tez topishga yordam beradi.",
+    "category": "Dev Tools",
+    "tags": [
+      "cheatsheet",
+      "dasturlash",
+      "reference"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "pentestgpt",
+    "title": "PentestGPT",
+    "url": "https://pentestgpt.com/",
+    "description": "Penetratsion test jarayonlarini rejalash va bajarishga yordam beruvchi AI asosidagi ochiq kodli loyiha. Docker muhiti, xavfsizlik vositalari va test seanslarini saqlash imkoniyatlari bilan ruxsat berilgan tizimlar xavfsizligini tekshirishga mo‘ljallangan.",
+    "category": "Security",
+    "tags": [
+      "ai",
+      "pentest",
+      "xavfsizlik"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "uiverse",
+    "title": "Uiverse",
+    "url": "https://uiverse.io/",
+    "description": "Hamjamiyat yaratgan ochiq kodli UI elementlari kutubxonasi. Tugmalar, kartalar va boshqa interfeys elementlarini topib, HTML/CSS, Tailwind yoki React loyihalariga mos koddan foydalanish mumkin.",
+    "category": "Design",
+    "tags": [
+      "ui",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "stockimg",
+    "title": "Stockimg AI",
+    "url": "https://stockimg.ai/",
+    "description": "Sun’iy intellekt yordamida vizual kontent yaratish platformasi. Logotip, stok rasm, illyustratsiya va ijtimoiy tarmoq postlari uchun tasvirlar tayyorlash orqali dizayn ishlarini tezlashtirishga yordam beradi.",
+    "category": "Design",
+    "tags": [
+      "ai",
+      "rasm",
+      "logo",
+      "kontent"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "nextcloud",
+    "title": "Nextcloud",
+    "url": "https://nextcloud.com/",
+    "description": "Fayllarni sinxronlash, ulashish va jamoaviy ishlash uchun ochiq kodli platforma. O‘z serveringizda joylashtirish, hujjatlar ustida hamkorlik qilish, chat, videoaloqa, taqvim va kontaktlarni boshqarish imkoniyatlarini birlashtiradi.",
+    "category": "Productivity",
+    "tags": [
+      "cloud",
+      "fayllar",
+      "hamkorlik",
+      "open-source"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "penpot",
+    "title": "Penpot",
+    "url": "https://penpot.app/",
+    "description": "Jamoalar uchun ochiq kodli interfeys dizayni va prototiplash platformasi. Brauzerda maketlar yaratish, dizayn tizimlarini yuritish hamda dizayner va dasturchilar o‘rtasidagi hamkorlikni tashkil qilishga yordam beradi.",
+    "category": "Design",
+    "tags": [
+      "ui",
+      "ux",
+      "prototip",
+      "open-source"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "bruno",
+    "title": "Bruno",
+    "url": "https://www.usebruno.com/",
+    "description": "Git bilan ishlashga mos ochiq kodli API klienti. API so‘rovlari kolleksiyalarini lokal fayllarda saqlash, repozitoriy orqali versiyalash va jamoa bilan birga API sinovlarini yuritish imkonini beradi.",
+    "category": "Dev Tools",
+    "tags": [
+      "api",
+      "testing",
+      "git",
+      "open-source"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "obsidian",
+    "title": "Obsidian",
+    "url": "https://obsidian.md/",
+    "description": "Shaxsiy qaydlar va bilimlar bazasini yuritish ilovasi. Markdown fayllarda yozish, qaydlarni o‘zaro bog‘lash, bilimlar grafini ko‘rish va plaginlar yordamida ish muhitini moslashtirish imkonini beradi.",
+    "category": "Productivity",
+    "tags": [
+      "qaydlar",
+      "markdown",
+      "bilim",
+      "notes"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "rancher-desktop",
+    "title": "Rancher Desktop",
+    "url": "https://rancherdesktop.io/",
+    "description": "Kompyuterda konteynerlar va Kubernetes bilan ishlash uchun ochiq kodli dastur. macOS, Windows va Linux muhitlarida konteynerli ilovalarni lokal ishlab chiqish va sinash uchun zarur vositalarni taqdim etadi.",
+    "category": "Dev Tools",
+    "tags": [
+      "containers",
+      "kubernetes",
+      "devops"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "lovable",
+    "title": "Lovable",
+    "url": "https://lovable.dev/",
+    "description": "Oddiy tildagi topshiriqlar yordamida veb-ilovalar va saytlar yaratish platformasi. G‘oyani ishlaydigan prototipga aylantirish, tayyor shablonlardan foydalanish va tashqi xizmatlar bilan integratsiya qilishga yordam beradi.",
+    "category": "Web Builders",
+    "tags": [
+      "ai",
+      "sayt",
+      "ilova",
+      "prototip"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "bklit",
+    "title": "Bklit UI",
+    "url": "https://bklit.com/",
+    "description": "React, shadcn/ui va React Native loyihalari uchun ochiq kodli diagramma komponentlari kutubxonasi. Chiziqli, ustunli, doiraviy va boshqa grafiklarni loyiha kodiga qo‘shib, o‘z ehtiyojingizga moslashtirish imkonini beradi.",
+    "category": "Dev Tools",
+    "tags": [
+      "react",
+      "charts",
+      "shadcn",
+      "data-viz"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "gsap",
+    "title": "GSAP",
+    "url": "https://gsap.com/",
+    "description": "Veb-interfeyslar uchun JavaScript animatsiya kutubxonasi. Elementlar, SVG va matnni jonlantirish, vaqt chiziqlari tuzish hamda sahifa aylantirilishiga bog‘langan murakkab animatsiyalar yaratishga yordam beradi.",
+    "category": "Dev Tools",
+    "tags": [
+      "javascript",
+      "animatsiya",
+      "svg",
+      "scroll"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "spline",
+    "title": "Spline",
+    "url": "https://spline.design/",
+    "description": "Brauzerda interaktiv 3D dizaynlar yaratish platformasi. 3D obyektlar, materiallar, yoritish va animatsiyalar bilan ishlash, jamoa bilan sahnalarni tahrirlash hamda natijani sayt yoki ilovaga joylashtirish mumkin.",
+    "category": "Design",
+    "tags": [
+      "3d",
+      "interaktiv",
+      "animatsiya"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "delphitools",
+    "title": "delphitools",
+    "url": "https://delphi.tools/",
+    "description": "Brauzerda kundalik vazifalarni bajarish uchun kichik ochiq kodli vositalar to‘plami. Rasmlar va PDF bilan ishlash, fayllarni o‘girish, rang palitralari, QR kod, matn, audio, video va dasturchilar uchun yordamchi vositalarni jamlaydi.",
+    "category": "Online Tools",
+    "tags": [
+      "pdf",
+      "rasm",
+      "fayllar",
+      "utilities"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "framer",
+    "title": "Framer",
+    "url": "https://www.framer.com/",
+    "description": "Vizual muharrir va AI yordamida saytlar yaratish hamda nashr qilish platformasi. Moslashuvchan sahifalar, animatsiyalar, CMS, hosting va SEO imkoniyatlari orqali portfolio, landing sahifa va biznes saytlarini tayyorlashga yordam beradi.",
+    "category": "Web Builders",
+    "tags": [
+      "sayt",
+      "no-code",
+      "cms",
+      "dizayn"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "bolt",
+    "title": "Bolt",
+    "url": "https://bolt.new/",
+    "description": "AI bilan suhbatlashib veb-saytlar, ilovalar va prototiplar yaratish platformasi. G‘oyani tavsiflash, kodni rivojlantirish va loyihani tayyorlash jarayonini bir ish muhitida olib borishga yordam beradi.",
+    "category": "Web Builders",
+    "tags": [
+      "ai",
+      "dasturlash",
+      "sayt",
+      "prototip"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "ideogram",
+    "title": "Ideogram",
+    "url": "https://ideogram.ai/",
+    "description": "Matnli topshiriqlardan rasmlar yaratish va mavjud tasvirlarni tahrirlash uchun AI platformasi. Rasmdagi yozuvlar, logotip g‘oyalari, fonlar va boshqa vizual materiallar bilan ishlash uchun vositalarni taqdim etadi.",
+    "category": "Design",
+    "tags": [
+      "ai",
+      "rasm",
+      "tipografiya",
+      "logo"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "adobe-express",
+    "title": "Adobe Express",
+    "url": "https://www.adobe.com/express/",
+    "description": "Ijtimoiy tarmoq postlari, rasmlar, videolar va reklama materiallarini yaratish uchun dizayn ilovasi. Tayyor shablonlar, foto va video tahrirlash hamda generativ AI vositalari yordamida kontent tayyorlashni soddalashtiradi.",
+    "category": "Design",
+    "tags": [
+      "adobe",
+      "kontent",
+      "video",
+      "shablon"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "n8n",
+    "title": "n8n",
+    "url": "https://n8n.io/",
+    "description": "Xizmatlar, API va AI agentlarini vizual ish jarayonlariga bog‘lash uchun avtomatlashtirish platformasi. Takroriy vazifalarni bosqichlarga ajratish, ma’lumotlarni uzatish va jarayonlarning har bir qadamini kuzatishga yordam beradi.",
+    "category": "Automation",
+    "tags": [
+      "workflows",
+      "ai",
+      "integratsiya"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "excalidraw",
+    "title": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "description": "Qo‘lda chizilgandek ko‘rinadigan diagrammalar va eskizlar uchun onlayn doska. G‘oyalarni tasvirlash, tizim sxemalari, wireframe va oqim diagrammalarini chizish hamda real vaqtda hamkorlik qilishga yordam beradi.",
+    "category": "Design",
+    "tags": [
+      "whiteboard",
+      "diagramma",
+      "eskiz"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "granola",
+    "title": "Granola",
+    "url": "https://www.granola.ai/",
+    "description": "Uchrashuvlar uchun AI qaydlar ilovasi. Siz yozgan qisqa qaydlar va suhbat mazmuni asosida tartibli konspektlar, asosiy fikrlar va keyingi vazifalarni tayyorlashga yordam beradi.",
+    "category": "Productivity",
+    "tags": [
+      "ai",
+      "uchrashuv",
+      "qaydlar"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "baserow",
+    "title": "Baserow",
+    "url": "https://baserow.io/",
+    "description": "Kod yozmasdan ma’lumotlar bazalari va ichki ilovalar yaratish uchun ochiq kodli platforma. Jadval ko‘rinishida ma’lumotlarni boshqarish, jamoa bilan ishlash va ma’lumotlarga tayangan ish jarayonlarini tashkil qilish imkonini beradi.",
+    "category": "Productivity",
+    "tags": [
+      "database",
+      "no-code",
+      "open-source"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "libretranslate",
+    "title": "LibreTranslate",
+    "url": "https://libretranslate.com/",
+    "description": "Matn va fayllarni tarjima qilish uchun ochiq kodli mashina tarjimasi xizmati va API. Argos Translate asosida ishlaydi; o‘z serveringizda joylashtirish yoki boshqariladigan tarjima xizmatidan foydalanish mumkin.",
+    "category": "Online Tools",
+    "tags": [
+      "tarjima",
+      "api",
+      "open-source"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "v0",
+    "title": "v0",
+    "url": "https://v0.app/",
+    "description": "Vercel tomonidan yaratilgan AI yordamida veb-interfeys va to‘liq ilovalar qurish platformasi. Matnli topshiriq yoki shablondan boshlash, dizaynni tahrirlash, GitHub bilan sinxronlash va Vercelga joylash imkoniyatlarini taqdim etadi.",
+    "category": "Web Builders",
+    "tags": [
+      "ai",
+      "vercel",
+      "ui",
+      "sayt"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "skills-sh",
+    "title": "skills.sh",
+    "url": "https://www.skills.sh/",
+    "description": "AI agentlari uchun qayta ishlatiladigan ko‘nikmalar katalogi. Dasturlash, dizayn va boshqa vazifalar bo‘yicha amaliy yo‘riqnomalar to‘plamlarini topish, ko‘rib chiqish va mos agentga o‘rnatishga yordam beradi.",
+    "category": "Dev Tools",
+    "tags": [
+      "ai",
+      "agents",
+      "skills"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "shadergradient",
+    "title": "Shader Gradient",
+    "url": "https://shadergradient.co/",
+    "description": "Dizaynlar uchun shader asosidagi harakatlanuvchi gradientlar yaratishga mo‘ljallangan vosita. Rangli fonlar va vizual effektlar bilan tajriba qilib, veb-loyiha uchun gradient ko‘rinishini tanlashga yordam beradi.",
+    "category": "Design",
+    "tags": [
+      "gradient",
+      "shader",
+      "fon"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "dark-design",
+    "title": "Dark Design",
+    "url": "https://www.dark.design/",
+    "description": "To‘q rangli veb-saytlar dizayni uchun ilhom galereyasi. Agentlik, dasturiy mahsulot, portfolio va boshqa yo‘nalishlardagi saytlarni ko‘rib, rang, tipografiya va sahifa tuzilishi bo‘yicha g‘oyalar topish mumkin.",
+    "category": "Design Inspiration",
+    "tags": [
+      "dark-mode",
+      "inspiration",
+      "web"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "durves",
+    "title": "Durves",
+    "url": "https://www.durves.com/",
+    "description": "Geometrik va to‘lqinsimon dizayn naqshlarini yaratish vositasi. O‘lcham, rang, nuqta radiusi, amplituda va chastota kabi parametrlarni sozlab, natijani PNG yoki SVG shaklida olish mumkin.",
+    "category": "Design",
+    "tags": [
+      "pattern",
+      "svg",
+      "generator"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "calltoinspiration",
+    "title": "CallToInspiration",
+    "url": "https://calltoinspiration.com/",
+    "description": "Dizayn va mahsulot g‘oyalarini topish uchun ilhom platformasi. Turli loyihalar va interfeys namunalarini ko‘rib, yangi sayt yoki mahsulot uchun vizual yo‘nalish va yechimlar izlashga yordam beradi.",
+    "category": "Design Inspiration",
+    "tags": [
+      "ui",
+      "inspiration",
+      "product"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "supahero",
+    "title": "Supahero",
+    "url": "https://supahero.io/",
+    "description": "Veb-saytlarning birinchi ekrani — hero bo‘limlari uchun saralangan ilhom kutubxonasi. Sarlavha, vizual kompozitsiya va chaqiriq tugmalarining qanday birlashtirilishini turli namunalar orqali o‘rganish mumkin.",
+    "category": "Design Inspiration",
+    "tags": [
+      "hero",
+      "landing",
+      "inspiration"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "screenflow",
+    "title": "ScreenFlow",
+    "url": "https://screenflow.dev/",
+    "description": "Matnli g‘oyadan mobil ilova ekranlarini yaratishga yordam beruvchi AI dizayn vositasi. Bir nechta ekranli interfeyslar tayyorlash va ularni Figma yoki kod ko‘rinishida eksport qilish imkoniyatlarini taklif etadi.",
+    "category": "Design",
+    "tags": [
+      "ai",
+      "mobile",
+      "ui",
+      "figma"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "artflo",
+    "title": "Artflo",
+    "url": "https://artflo.ai/",
+    "description": "AI yordamidagi ijodiy ish jarayonlari uchun loyiha muhiti. G‘oyalar va vizual loyihalar ustida ishlash, tasvir yaratish vositalaridan foydalanish va ishlarni bitta workspace ichida tashkil etishga mo‘ljallangan.",
+    "category": "Design",
+    "tags": [
+      "ai",
+      "tasvir",
+      "workspace"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "lightpdf",
+    "title": "LightPDF",
+    "url": "https://lightpdf.com/",
+    "description": "PDF hujjatlarni tahrirlash, o‘girish, izohlash va imzolash uchun vositalar to‘plami. Hujjat sahifalarini tartiblash va AI yordamida hujjat mazmuni bo‘yicha savol-javob qilish imkoniyatlarini ham taklif etadi.",
+    "category": "Online Tools",
+    "tags": [
+      "pdf",
+      "hujjat",
+      "ai"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "emugames",
+    "title": "Emugames",
+    "url": "https://emugames.com/",
+    "description": "Brauzerda o‘ynash uchun onlayn o‘yinlar katalogi. Arkada, boshqotirma, poyga, strategiya va boshqa janrlardagi o‘yinlarni topish hamda alohida o‘rnatishsiz ochish imkonini beradi.",
+    "category": "Entertainment",
+    "tags": [
+      "oyinlar",
+      "arcade",
+      "browser"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "pricingpages",
+    "title": "PricingPages.design",
+    "url": "https://pricingpages.design/",
+    "description": "Narxlash sahifalari dizayni uchun saralangan namunalar galereyasi. Tarif kartalari, taqqoslash jadvallari, obuna variantlari va boshqa dizayn yechimlarini komponent hamda uslub bo‘yicha ko‘rib chiqish mumkin.",
+    "category": "Design Inspiration",
+    "tags": [
+      "pricing",
+      "saas",
+      "inspiration"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "navbar-gallery",
+    "title": "Navbar Gallery",
+    "url": "https://www.navbar.gallery/",
+    "description": "Veb-sayt navigatsiya panellari uchun ilhom galereyasi. Desktop va mobil menyularni, dropdown, mega menu va yon panellarni turi hamda uslubi bo‘yicha solishtirib ko‘rishga yordam beradi.",
+    "category": "Design Inspiration",
+    "tags": [
+      "navbar",
+      "navigation",
+      "ui"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "cta-gallery",
+    "title": "CTA.gallery",
+    "url": "https://www.cta.gallery/",
+    "description": "Harakatga undovchi tugma va bo‘limlar dizayni uchun ilhom to‘plami. Ro‘yxatdan o‘tish, xarid, yuklab olish, forma va obuna chaqiriqlari qanday taqdim etilishini turli namunalarda ko‘rish mumkin.",
+    "category": "Design Inspiration",
+    "tags": [
+      "cta",
+      "conversion",
+      "inspiration"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "footer-design",
+    "title": "Footer Design",
+    "url": "https://www.footer.design/",
+    "description": "Veb-saytlarning pastki bo‘limlari uchun saralangan dizayn galereyasi. Tipografik, animatsiyali, kartali, yorqin va to‘q footer namunalarini uslub bo‘yicha topib, sahifaga mos g‘oyalarni o‘rganish mumkin.",
+    "category": "Design Inspiration",
+    "tags": [
+      "footer",
+      "web",
+      "inspiration"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-09T00:00:00.000Z",
+    "resourceType": "website"
+  },
+  {
+    "id": "youtube-fireship",
+    "title": "Fireship",
+    "url": "https://www.youtube.com/@Fireship",
+    "description": "Dasturlash, web texnologiyalari va zamonaviy developer vositalarini qisqa, dinamik videolarda tushuntiradigan kanal.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "coding",
+      "web"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-freecodecamp",
+    "title": "freeCodeCamp.org",
+    "url": "https://www.youtube.com/@freecodecamp",
+    "description": "Frontend, backend, Python, data science va boshqa yo‘nalishlarda uzun bepul kurslar kutubxonasi.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "courses",
+      "programming"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "youtube-kurzgesagt",
+    "title": "Kurzgesagt – In a Nutshell",
+    "url": "https://www.youtube.com/@kurzgesagt",
+    "description": "Ilm-fan, kosmos, biologiya va kelajak mavzularini chiroyli animatsiyalar orqali yoritadigan kanal.",
+    "category": "Learning",
+    "tags": [
+      "youtube",
+      "science",
+      "animation"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "youtube"
+  },
+  {
+    "id": "telegram-durov",
+    "title": "Pavel Durov",
+    "url": "https://t.me/durov",
+    "description": "Telegram asoschisi Pavel Durovning rasmiy kanali: texnologiya, maxfiylik va platforma yangiliklari.",
+    "category": "Dev Tools",
+    "tags": [
+      "telegram",
+      "privacy",
+      "tech"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "movie-interstellar",
+    "title": "Interstellar",
+    "url": "https://www.imdb.com/title/tt0816692/",
+    "description": "Kosmos, vaqt va insoniyat kelajagi haqidagi epik ilmiy-fantastik film. Film haqida batafsil ma’lumot IMDb’da.",
+    "category": "Entertainment",
+    "tags": [
+      "movie",
+      "sci-fi",
+      "imdb"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "movie"
+  },
+  {
+    "id": "movie-inception",
+    "title": "Inception",
+    "url": "https://www.imdb.com/title/tt1375666/",
+    "description": "Tushlar ichidagi tushlar va g‘oya kuchi haqida Nolan rejissyorligidagi mashhur triller.",
+    "category": "Entertainment",
+    "tags": [
+      "movie",
+      "thriller",
+      "imdb"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "movie"
+  },
+  {
+    "id": "movie-matrix",
+    "title": "The Matrix",
+    "url": "https://www.imdb.com/title/tt0133093/",
+    "description": "Reallik, tanlov va sun’iy olam haqidagi kiberpank klassikasi. Aktyorlar va sharhlar IMDb’da.",
+    "category": "Entertainment",
+    "tags": [
+      "movie",
+      "cyberpunk",
+      "classic"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "movie"
+  },
+  {
+    "id": "book-pride-prejudice",
+    "title": "Pride and Prejudice",
+    "url": "https://www.gutenberg.org/ebooks/1342",
+    "description": "Jane Austenning klassik romani. Project Gutenberg orqali bepul onlayn o‘qish va yuklab olish mumkin.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "classic",
+      "austen"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "book"
+  },
+  {
+    "id": "book-sherlock-holmes",
+    "title": "The Adventures of Sherlock Holmes",
+    "url": "https://www.gutenberg.org/ebooks/1661",
+    "description": "Arthur Conan Doylening mashhur detektiv hikoyalari to‘plami, bepul raqamli formatda.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "detective",
+      "doyle"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "book"
+  },
+  {
+    "id": "book-frankenstein",
+    "title": "Frankenstein",
+    "url": "https://www.gutenberg.org/ebooks/84",
+    "description": "Mary Shelleyning ilm, mas’uliyat va insoniylik haqida o‘ylantiradigan gotik romani.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "gothic",
+      "shelley"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "book"
+  },
+  {
+    "id": "telegram-samarbadriddinov",
+    "title": "Sammi va Sammi Agency",
+    "url": "https://t.me/samarbadriddinov",
+    "description": "Sammi — zamonaviy usulda IT bilimlarini o‘rgatuvchi premium platforma. Sammi Agency esa premium IT xizmatlari, web-saytlar va mobil ilovalar yaratadi.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "sammi",
+      "it",
+      "agency"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-sacred-shop",
+    "title": "Sacred Shop",
+    "url": "https://t.me/Sacred_Shop",
+    "description": "Kompyuter ehtiyot qismlari va telefon periferiya qurilmalarini topish hamda xarid qilish uchun savdo kanali.",
+    "category": "Online Tools",
+    "tags": [
+      "telegram",
+      "shop",
+      "hardware"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-fikrlog",
+    "title": "Fikrlar daftari",
+    "url": "https://t.me/fikrlog",
+    "description": "Kundalik fikrlar, kuzatuvlar va ilhom beruvchi yozuvlar jamlanadigan shaxsiy blog kanali.",
+    "category": "Entertainment",
+    "tags": [
+      "telegram",
+      "blog",
+      "ideas"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-fintech-jobs",
+    "title": "Fintech Jobs",
+    "url": "https://t.me/fintech_jobs",
+    "description": "Fintech, bank texnologiyalari va raqamli moliya yo‘nalishlaridagi ish imkoniyatlari uchun kanal.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "fintech"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-ayti-jobs",
+    "title": "Ayti — IT Jobs",
+    "url": "https://t.me/ayti_jobs",
+    "description": "IT, dizayn va zamonaviy sohalarga oid yangi hamda TOP bo‘sh ish o‘rinlari jamlanadigan kanal.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "it",
+      "design"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-frontend-vacancy",
+    "title": "Frontend Vacancy",
+    "url": "https://t.me/frontend_vacancy",
+    "description": "Frontend dasturchilar uchun vakansiyalar, stajirovkalar va ishga kirish imkoniyatlari.",
+    "category": "Dev Tools",
+    "tags": [
+      "telegram",
+      "jobs",
+      "frontend"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-mjb-uz",
+    "title": "Muhammadjavohir",
+    "url": "https://t.me/mjb_uz",
+    "description": "Muhammadjavohirning fikrlari, frontend dasturlash va texnologiya mavzulariga oid shaxsiy kanali.",
+    "category": "Dev Tools",
+    "tags": [
+      "telegram",
+      "frontend",
+      "blog"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-yosh-avlod",
+    "title": "Yosh Avlod",
+    "url": "https://t.me/Yosh_avlod_kanali",
+    "description": "IT, kompyuter texnologiyalari va dasturlashga qiziqqan yoshlar uchun foydali kanal.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "it",
+      "education",
+      "youth"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-click-jobs",
+    "title": "Click Jobs",
+    "url": "https://t.me/click_jobs",
+    "description": "Zamonaviy kasblar bo‘yicha mos ish o‘rinlari va kerakli kadrlarni topishga yordam beruvchi sahifa.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "career"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-freelance-uzb",
+    "title": "Freelance UZB",
+    "url": "https://t.me/freelance_uzb",
+    "description": "IT va ta’lim mutaxassislari hamda biznes egalari uchun masofadan ish berish va ish topish platformasi.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "freelance",
+      "remote",
+      "jobs"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-freelance-link",
+    "title": "Freelance Link",
+    "url": "https://t.me/freelance_link",
+    "description": "Ishchi va ish beruvchini bog‘laydigan zamonaviy freelance va vakansiya platformasi.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "freelance",
+      "jobs"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-techjobs-vakansiya",
+    "title": "Techjobs Vakansiya",
+    "url": "https://t.me/techjobs_vakansiya",
+    "description": "Techjobs rekruting kompaniyasining IT vakansiyalari va ish beruvchilar uchun e’lonlar kanali.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "recruiting",
+      "it-jobs"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-frontend-jobo",
+    "title": "FrontEnd Jobo",
+    "url": "https://t.me/frontEndJobo",
+    "description": "Yuqori maoshli IT vakansiyalarni jamlaydigan o‘zbekcha va ruscha ishlar agregatori.",
+    "category": "Dev Tools",
+    "tags": [
+      "telegram",
+      "frontend",
+      "vacancy"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-jobmarket-uz",
+    "title": "JobMarket UZ",
+    "url": "https://t.me/jobmarket_uz",
+    "description": "O‘zbekistondagi turli yo‘nalishlar bo‘yicha ish o‘rinlari va vakansiyalar kanali.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "uzbekistan"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-kasbim-uz",
+    "title": "Kasbim UZ",
+    "url": "https://t.me/kasbim_uz",
+    "description": "Kasb va ish tanlashga yordam beradigan vakansiyalar, e’lonlar va mehnat bozori yangiliklari.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "career",
+      "jobs"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-mohirspeaks",
+    "title": "Mohir Speaks",
+    "url": "https://t.me/Mohirspeaks",
+    "description": "Muallifning shaxsiy fikrlari, hayotiy kuzatuvlari va mulohazalari bilan tanishish mumkin bo‘lgan kanal.",
+    "category": "Entertainment",
+    "tags": [
+      "telegram",
+      "personal",
+      "thoughts"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-webmakon",
+    "title": "Webmakon",
+    "url": "https://t.me/webmakon",
+    "description": "IT texnologiyalari, gadjetlar, neyron tarmoqlar va IT mutaxassislari uchun foydali resurslar kanali.",
+    "category": "Dev Tools",
+    "tags": [
+      "telegram",
+      "technology",
+      "ai"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-digitalitvacancy",
+    "title": "Digital IT Vacancy",
+    "url": "https://t.me/digitalitvacancy",
+    "description": "Raqamli ta’lim va IT mehnat bozoriga oid vakansiyalar, yo‘nalishlar hamda kompaniya talablari.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "digital",
+      "vacancy"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-exampleuz",
+    "title": "Example.uz",
+    "url": "https://t.me/Exampleuz",
+    "description": "Yuqori daromadli va onlayn ishlash imkoniyatlari haqida e’lonlar hamda foydali tavsiyalar.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "remote-work",
+      "career"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-baholashuz",
+    "title": "Baholash Uz",
+    "url": "https://t.me/BaholashUz",
+    "description": "Bilim va malakalarni baholash agentligi yangiliklari, testlar va baholash imkoniyatlari.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "education",
+      "assessment"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-diniysavollar",
+    "title": "Diniy Savollar",
+    "url": "https://t.me/diniysavollar",
+    "description": "O‘zbekiston musulmonlari idorasi qoshidagi Fatvo markazining rasmiy savol-javob kanali.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "official",
+      "questions"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-joblinkuz",
+    "title": "Joblink UZ",
+    "url": "https://t.me/joblinkuz",
+    "description": "Orzu qilingan ishni topish va mos nomzodlar bilan bog‘lanish uchun vakansiyalar platformasi.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "career"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-freelancer-uzbek",
+    "title": "Freelancer Uzbek",
+    "url": "https://t.me/freelancer_Uzbek",
+    "description": "Freelancerlar va biznes egalari uchun masofaviy ish, vakansiya, loyiha, rezyume va e’lonlar kanali.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "freelance",
+      "remote"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-rizqimuz",
+    "title": "Rizqi M UZ",
+    "url": "https://t.me/rizqimuz",
+    "description": "Ishchi va ish beruvchini uchrashtiradigan, foydali ish imkoniyatlarini ulashadigan milliy platforma.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "platform"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-ish-topish",
+    "title": "Ish Topish — Xodim Topish",
+    "url": "https://telegram.me/+dvIi_Phm-2kwMTEy",
+    "description": "Vakansiya joylashtirish va mos xodim topish imkonini beradigan ish izlash hamjamiyati.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "recruitment"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-unilance",
+    "title": "Unilance",
+    "url": "https://t.me/unilance",
+    "description": "Litsenziya asosida faoliyat yurituvchi ish va freelance imkoniyatlari kanali.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "freelance",
+      "jobs"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-ustoz-shogird-sohalar",
+    "title": "Ustoz-Shogird Sohalar",
+    "url": "https://t.me/UstozShogirdSohalar",
+    "description": "Turli sohalarda ustoz izlash yoki shogird topish uchun e’lonlar va hamkorlik kanali.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "mentor",
+      "education"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-ustoz-shogird",
+    "title": "Ustoz-Shogird Jobs",
+    "url": "https://t.me/UstozShogird",
+    "description": "Ustoz-shogird yo‘nalishidagi ish, amaliyot va vakansiyalar uchun maxsus kanal.",
+    "category": "Learning",
+    "tags": [
+      "telegram",
+      "jobs",
+      "mentor"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {
+    "id": "telegram-ish-toshkent",
+    "title": "Ish Toshkent",
+    "url": "https://t.me/Ish_Toshkentt",
+    "description": "Toshkentdagi turli sohalarga oid ish o‘rinlari va kundalik vakansiyalar kanali.",
+    "category": "Marketing",
+    "tags": [
+      "telegram",
+      "jobs",
+      "tashkent"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "resourceType": "telegram"
+  },
+  {"id":"youtube-sajjaad-khader","title":"Sajjaad Khader","url":"https://www.youtube.com/@SajjaadKhader","description":"Texnologiyaga kirish, IT karyera va katta kompaniyalarda ishlash bo‘yicha maslahatlar.","category":"Learning","tags":["youtube","career","tech"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-bart-slodyczka","title":"Bart Slodyczka","url":"https://www.youtube.com/@BartSlodyczka","description":"AI vositalari va modellari bo‘yicha amaliy qo‘llanmalar va yangiliklar.","category":"AI Tools","tags":["youtube","ai","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-xqcow","title":"xQcOW","url":"https://www.youtube.com/@xQcOW","description":"xQc strimlaridan gameplay, reaksiyalar va ko‘ngilochar lavhalar.","category":"Entertainment","tags":["youtube","stream","gaming"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-driftwood-intelligence","title":"Driftwood Intelligence","url":"https://www.youtube.com/@DriftwoodIntelligence","description":"Texnologiya va biznes voqealarini, ayniqsa Xitoy bozorini tahlil qiluvchi kanal.","category":"Marketing","tags":["youtube","technology","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-azizrakhimov","title":"Aziz Rakhimov","url":"https://www.youtube.com/@azizrakhimov","description":"Kitoblardan parchalar, iqtiboslar va podkast suhbatlar.","category":"Learning","tags":["youtube","books","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-qizilchiziq","title":"Qizil Chiziq","url":"https://www.youtube.com/@qizil%C3%A7iziq","description":"Fan, psixologiya va sotsiologiya mavzulariga sodda ilmiy izohlar.","category":"Learning","tags":["youtube","science","psychology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-codingkoalaa","title":"The Coding Koala","url":"https://www.youtube.com/@thecodingkoalaa","description":"Computer science, dasturlash va texnologik biznes haqida videolar.","category":"Dev Tools","tags":["youtube","coding","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-linus-tech-tips","title":"Linus Tech Tips","url":"https://www.youtube.com/@LinusTechTips","description":"Iste’molchi texnologiyalari, qurilmalar va texnika sharhlari.","category":"Dev Tools","tags":["youtube","hardware","reviews"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-stefan-mischook","title":"Stefan Mischook","url":"https://www.youtube.com/@StefanMischook","description":"Web dasturlash, tadbirkorlik va texnologik ta’lim bo‘yicha maslahatlar.","category":"Learning","tags":["youtube","web-development","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-islomuz","title":"Islom.uz","url":"https://www.youtube.com/@islomuz","description":"Islom.uz portalining rasmiy islomiy ma’rifat va diniy ta’lim kanali.","category":"Learning","tags":["youtube","islam","education"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-codewithyousaf","title":"Code With Yousaf","url":"https://www.youtube.com/@codewithyousaf","description":"React, Node.js, MERN va AI coding vositalari bilan amaliy loyihalar.","category":"Dev Tools","tags":["youtube","react","ai-coding"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-theprimetimeagen","title":"ThePrimeTimeagen","url":"https://www.youtube.com/@ThePrimeTimeagen","description":"Dasturlash, dasturchilar hayoti va strimlardan texnologik lavhalar.","category":"Dev Tools","tags":["youtube","programming","stream"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-bekolimjon","title":"Bek Olimjon","url":"https://www.youtube.com/@bekolimjon","description":"O‘zbek tilida ilm, oftalmologiya va foydali suhbatlar.","category":"Learning","tags":["youtube","uzbek","science"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-azim","title":"Azim","url":"https://www.youtube.com/@azim","description":"Dasturchi hayoti va dasturlash tajribalariga oid hikoyalar.","category":"Dev Tools","tags":["youtube","developer","stories"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-bart-localai","title":"Bart Explains Local AI","url":"https://www.youtube.com/@bartexplainslocalai","description":"Uy sharoitida local AI modellarini ishga tushirish bo‘yicha darslar.","category":"AI Tools","tags":["youtube","local-ai","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-fnnhq","title":"FNN HQ","url":"https://www.youtube.com/@fnnhq","description":"Fintech yangiliklarini tahlil qiluvchi qisqa brifinglar.","category":"Marketing","tags":["youtube","fintech","news"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-changelog","title":"The Changelog","url":"https://www.youtube.com/@Changelog","description":"Open source, dasturlash, AI va web haqida developer podkastlari.","category":"Dev Tools","tags":["youtube","podcast","opensource"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-kaiexplains","title":"Kai Explains","url":"https://www.youtube.com/@kaiexplainsYT","description":"AI yangiliklari, vositalari va sun’iy intellekt trendlari.","category":"AI Tools","tags":["youtube","ai","news"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-hnasr","title":"Hussein Nasser","url":"https://www.youtube.com/@hnasr","description":"Software engineering, backend va amaliy kod misollari.","category":"Dev Tools","tags":["youtube","backend","engineering"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-ulugbek-samigjonov","title":"Ulugbek Samigjonov","url":"https://www.youtube.com/@UlugbekSamigjonov","description":"Web dasturlash kurslari, amaliy mashqlar va IT karyera yo‘li.","category":"Learning","tags":["youtube","web-development","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-lex-fridman","title":"Lex Fridman Podcast","url":"https://www.youtube.com/@lexfridman","description":"Texnologiya, fan, AI va insoniyat kelajagi haqida podkastlar.","category":"Learning","tags":["youtube","podcast","technology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-syntaxfm","title":"Syntax","url":"https://www.youtube.com/@syntaxfm","description":"Frontend, full-stack va AI engineering haqida developer podkasti.","category":"Dev Tools","tags":["youtube","javascript","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-learn-english-tv","title":"Learn English With TV Series","url":"https://www.youtube.com/@LearnEnglishWithTVSeries","description":"Serial va filmlar orqali real ingliz tili, talaffuz va lug‘at darslari.","category":"Learning","tags":["youtube","english","language"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-english-with-lucy","title":"English with Lucy","url":"https://www.youtube.com/@EnglishwithLucy","description":"B1–C2 o‘quvchilar uchun ingliz tili, grammatika va talaffuz darslari.","category":"Learning","tags":["youtube","english","grammar"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-beyond-coding","title":"Beyond Coding","url":"https://www.youtube.com/@BeyondCoding","description":"Dasturchilar uchun texnik mahorat, AI, product fikrlash va karyera.","category":"Learning","tags":["youtube","career","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-11fs","title":"11:FS","url":"https://www.youtube.com/@11FS","description":"Fintech, bank, to‘lovlar va moliyaviy texnologiyalar haqidagi ko‘rsatuvlar.","category":"Marketing","tags":["youtube","fintech","banking"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-engvid-ronnie","title":"engVid: Ronnie","url":"https://www.youtube.com/@engvidRonnie","description":"Ingliz tili talaffuzi, grammatika, lug‘at va kundalik iboralar darslari.","category":"Learning","tags":["youtube","english","lessons"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-ycombinator","title":"Y Combinator","url":"https://www.youtube.com/@ycombinator","description":"Startap maslahatlari, founder hikoyalari, investitsiya va texnologik biznes.","category":"Marketing","tags":["youtube","startup","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-london-fintech","title":"The London FinTech Podcast","url":"https://www.youtube.com/@TheLondonFintechPodcast","description":"Fintech va moliyaviy xizmatlar kelajagi haqida mutaxassislar podkasti.","category":"Marketing","tags":["youtube","fintech","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-realsoft-uz","title":"RealSoft Uz","url":"https://www.youtube.com/@RealSoftUz","description":"O‘zbekiston IT kompaniyasining dasturiy mahsulotlari va texnologiya yangiliklari.","category":"Dev Tools","tags":["youtube","uzbekistan","software"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-developer-voices","title":"Developer Voices","url":"https://www.youtube.com/@DeveloperVoices","description":"Dasturchilar va texnik yetakchilar bilan software kelajagi haqida suhbatlar.","category":"Dev Tools","tags":["youtube","developers","podcast"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-bit-by-bit","title":"Bit By Bit Explained","url":"https://www.youtube.com/@BitByBitExplained404","description":"Kompyuter qurilmalari, texnik xususiyatlar va PC yig‘ish bo‘yicha izohlar.","category":"Dev Tools","tags":["youtube","hardware","pc"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-ertagakech","title":"Ertaga Kech","url":"https://www.youtube.com/@Ertagakech","description":"Sun’iy intellektni o‘rganish va undan foydalanishni boshlashga undovchi kanal.","category":"AI Tools","tags":["youtube","ai","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-samar-badriddinov","title":"Samar Badriddinov","url":"https://www.youtube.com/@SamarBadriddinov","description":"Dasturlash kurslari va IT bo‘yicha o‘quv materiallari.","category":"Learning","tags":["youtube","programming","courses"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-veritasium","title":"Veritasium","url":"https://www.youtube.com/@veritasium","description":"Fan, ta’lim va qiziqarli savollarni tajribalar orqali tushuntiruvchi kanal.","category":"Learning","tags":["youtube","science","education"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-coding2go","title":"Coding2go","url":"https://www.youtube.com/@coding2go","description":"HTML, CSS, JavaScript, React va zamonaviy web dasturlash darslari.","category":"Dev Tools","tags":["youtube","javascript","react"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-akhrorweb","title":"Akhrorweb","url":"https://www.youtube.com/@akhrorweb","description":"O‘zbek tilida HTML, CSS, JavaScript, React, Next.js va TypeScript darslari.","category":"Dev Tools","tags":["youtube","frontend","uzbek"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-traversy-media","title":"Traversy Media","url":"https://www.youtube.com/@TraversyMedia","description":"Web texnologiyalari, frontend frameworklar va backend dasturlash tutoriallari.","category":"Dev Tools","tags":["youtube","web-development","tutorials"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-birfoizbilim","title":"Bir Foiz Bilim","url":"https://www.youtube.com/@birfoizbilim","description":"AI texnologiyalarini biznesda qo‘llash va samarali vositalar tahlili.","category":"AI Tools","tags":["youtube","ai","business"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-hackhunt711","title":"HackHunt711","url":"https://www.youtube.com/@HackHunt711","description":"Kiberxavfsizlik va texnologiyalar bo‘yicha foydali kontent.","category":"Security","tags":["youtube","security","technology"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-muhammadjavohir-suratov","title":"Muhammadjavohir Suratov","url":"https://www.youtube.com/@MuhammadjavohirSuratov","description":"HTML, CSS, JavaScript, Git va web dasturlash texnologiyalari darslari.","category":"Dev Tools","tags":["youtube","frontend","javascript"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-saud-abdulwahed","title":"Saud Abdulwahed","url":"https://www.youtube.com/@SaudAbdulwahed","description":"Kiberxavfsizlik, hacking va dasturlash bo‘yicha darslar va maslahatlar.","category":"Security","tags":["youtube","cybersecurity","programming"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"youtube-brocodez","title":"Bro Code","url":"https://www.youtube.com/@BroCodez","description":"Dasturlash bo‘yicha sodda va amaliy bootcamp uslubidagi videolar.","category":"Dev Tools","tags":["youtube","coding","courses"],"isPinned":false,"createdAt":"2026-12-23T00:00:00.000Z","resourceType":"youtube"},
+  {"id":"book-alice-wonderland","title":"Alice’s Adventures in Wonderland","url":"https://www.gutenberg.org/ebooks/11","description":"Lyuis Kerrollning tasavvur va sarguzashtlarga boy mashhur klassik asari.","category":"Classic Literature","tags":["book","classic","fantasy"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-great-gatsby","title":"The Great Gatsby","url":"https://www.gutenberg.org/ebooks/64317","description":"Amerika orzusi, boylik va munosabatlar haqida F. Scott Fitzgerald romani.","category":"Classic Literature","tags":["book","classic","novel"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-meditations","title":"Meditations","url":"https://www.gutenberg.org/ebooks/2680","description":"Mark Avreliyning xotirjamlik, intizom va hayot falsafasi haqidagi fikrlari.","category":"Philosophy","tags":["book","philosophy","stoicism"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-republic","title":"The Republic","url":"https://www.gutenberg.org/ebooks/1497","description":"Aflotunning adolat, davlat va ideal jamiyat haqidagi falsafiy dialogi.","category":"Philosophy","tags":["book","philosophy","society"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-origin-species","title":"On the Origin of Species","url":"https://www.gutenberg.org/ebooks/2009","description":"Charlz Darvinning evolyutsiya va tabiiy tanlanish haqidagi ilmiy klassikasi.","category":"Science","tags":["book","science","biology"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-time-machine","title":"The Time Machine","url":"https://www.gutenberg.org/ebooks/35","description":"H. G. Wellsning vaqt bo‘ylab sayohat haqidagi ilmiy-fantastik qissasi.","category":"Science Fiction","tags":["book","sci-fi","wells"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-war-worlds","title":"The War of the Worlds","url":"https://www.gutenberg.org/ebooks/36","description":"Marsliklar bosqini va insoniyat kurashi tasvirlangan mashhur fantastik roman.","category":"Science Fiction","tags":["book","sci-fi","classic"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-principles-economics","title":"Principles of Economics","url":"https://www.gutenberg.org/ebooks/40074","description":"Iqtisodiyot asoslari, bozorlar va moliyaviy qarorlarni tushuntiruvchi o‘quv kitobi.","category":"Business & Economics","tags":["book","economics","business"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-art-war","title":"The Art of War","url":"https://www.gutenberg.org/ebooks/17405","description":"Strategiya, rejalashtirish va qaror qabul qilish haqida Sun Tszining klassik asari.","category":"Business & Economics","tags":["book","strategy","leadership"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-pragmatic-programmer","title":"The Pragmatic Programmer","url":"https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/","description":"Dasturchilar uchun kod sifati, fikrlash va professional odatlar bo‘yicha qo‘llanma.","category":"Programming","tags":["book","programming","software"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-clean-code","title":"Clean Code","url":"https://www.oreilly.com/library/view/clean-code-a/9780136083238/","description":"O‘qilishi oson, test qilinadigan va qo‘llab-quvvatlanadigan kod yozish tamoyillari.","category":"Programming","tags":["book","coding","best-practices"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-selfish-gene","title":"The Selfish Gene","url":"https://www.gutenberg.org/ebooks/67132","description":"Evolyutsiya, genlar va tirik organizmlar xulq-atvorini tushuntiruvchi ilmiy-ommabop kitob.","category":"Learning","tags":["book","biology","science"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-short-history-time","title":"A Brief History of Time","url":"https://www.hawking.org.uk/in-print/a-brief-history-of-time","description":"Koinot, vaqt, qora tuynuklar va fizika haqidagi mashhur ilmiy kitob.","category":"Learning","tags":["book","physics","space"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-how-things-work","title":"How Things Work","url":"https://www.gutenberg.org/ebooks/25576","description":"Kundalik qurilmalar va texnologiyalar qanday ishlashini sodda tilda tushuntiradi.","category":"Learning","tags":["book","technology","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-elements-style","title":"The Elements of Style","url":"https://www.gutenberg.org/ebooks/37134","description":"Aniq, qisqa va tushunarli yozish uchun klassik uslub qo‘llanmasi.","category":"Learning","tags":["book","writing","language"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-psychology-everyday","title":"Psychology and Life","url":"https://www.gutenberg.org/ebooks/4363","description":"Inson fikrlashi, xulqi va kundalik qarorlarini tushunishga yordam beruvchi o‘quv manbasi.","category":"Learning","tags":["book","psychology","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-moon","title":"From the Earth to the Moon","url":"https://www.gutenberg.org/ebooks/18857","description":"Oyga sayohat g‘oyasini ilmiy tasavvur va sarguzasht bilan yoritadigan Jyul Vern asari.","category":"Learning","tags":["book","space","adventure"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-wealth-nations","title":"The Wealth of Nations","url":"https://www.gutenberg.org/ebooks/3300","description":"Mehnat, bozor va iqtisodiy taraqqiyot asoslarini tushuntiruvchi klassik asar.","category":"Learning","tags":["book","economics","society"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-elements","title":"The Elements","url":"https://www.gutenberg.org/ebooks/21076","description":"Geometriya va matematik fikrlash asoslarini o‘rganish uchun tarixiy manba.","category":"Learning","tags":["book","math","education"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-enchiridion","title":"The Enchiridion","url":"https://www.gutenberg.org/ebooks/45109","description":"Stoik falsafa, o‘zini boshqarish va xotirjam yashash haqidagi qisqa qo‘llanma.","category":"Learning","tags":["book","philosophy","mindset"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-autobiography-franklin","title":"The Autobiography of Benjamin Franklin","url":"https://www.gutenberg.org/ebooks/20203","description":"Benjamin Franklinning hayoti, o‘qishi va mehnat tajribasi haqidagi avtobiografiyasi.","category":"Learning","tags":["book","biography","self-development"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-mythology","title":"Bulfinch’s Mythology","url":"https://www.gutenberg.org/ebooks/4927","description":"Yunon, Rim va boshqa qadimgi xalqlar afsonalari hamda qahramonlari to‘plami.","category":"Learning","tags":["book","mythology","history"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-world-facts","title":"The World Factbook","url":"https://www.cia.gov/the-world-factbook/","description":"Dunyo mamlakatlari, geografiya, aholi va iqtisodiy ko‘rsatkichlar haqida ma’lumotnoma.","category":"Learning","tags":["book","geography","reference"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-principia","title":"Philosophiæ Naturalis Principia Mathematica","url":"https://www.gutenberg.org/ebooks/28233","description":"Nyutonning klassik mexanika va gravitatsiya qonunlariga bag‘ishlangan ilmiy asari.","category":"Learning","tags":["book","physics","science"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-scientific-method","title":"The Scientific Method","url":"https://www.gutenberg.org/ebooks/16879","description":"Kuzatish, tajriba va dalil asosida ilmiy fikrlash tamoyillarini tushuntiruvchi manba.","category":"Learning","tags":["book","science","research"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-art-of-war-learning","title":"The Art of War — Study Edition","url":"https://www.gutenberg.org/ebooks/17405","description":"Strategik fikrlash, reja tuzish va vaziyatni tahlil qilish bo‘yicha o‘quv nashri.","category":"Learning","tags":["book","strategy","learning"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-upanishads","title":"The Upanishads","url":"https://www.gutenberg.org/ebooks/3283","description":"Sharq falsafasi, ong va insonning ichki dunyosi haqida qadimiy ta’limotlar.","category":"Learning","tags":["book","philosophy","wisdom"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"},
+  {"id":"book-essays-emerson","title":"Essays by Ralph Waldo Emerson","url":"https://www.gutenberg.org/ebooks/2944","description":"Mustaqil fikrlash, tabiat va shaxsiy rivojlanish haqidagi falsafiy esselar.","category":"Learning","tags":["book","essays","self-development"],"isPinned":false,"createdAt":"2026-12-26T00:00:00.000Z","resourceType":"book"}
+]

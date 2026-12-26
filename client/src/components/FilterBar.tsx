@@ -1,0 +1,4 @@
+import { Grid2X2, List } from 'lucide-react';
+export function FilterBar({ filters, selected, select, view, setView }: { filters: [string, number][]; selected: string; select: (s: string) => void; view: string; setView: (s: 'grid' | 'list') => void }) {
+  return <section className="filterbar" aria-label="Filter and view controls"><div className="pills">{filters.map(([name, count]) => <button key={name} className={`pill ${selected === name ? 'selected' : ''}`} aria-pressed={selected === name} onClick={() => select(name)}>{name} <span>({count})</span></button>)}</div><div className="view-toggle" role="group" aria-label="View layout">{(['grid', 'list'] as const).map(mode => <button key={mode} className={`icon-button ${view === mode ? 'active' : ''}`} aria-label={`${mode === 'grid' ? 'Grid' : 'List'} view`} aria-pressed={view === mode} onClick={() => setView(mode)}>{mode === 'grid' ? <Grid2X2 size={18}/> : <List size={18}/>}</button>)}</div></section>;
+}

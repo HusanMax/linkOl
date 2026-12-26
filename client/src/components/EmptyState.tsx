@@ -1,0 +1,2 @@
+import { SearchX } from 'lucide-react';
+export function EmptyState({ reset, title, description }: { title?: string; description?: string; reset: () => void }) { return <section className="empty-state"><SearchX size={28}/><h2>{title || 'No matching resources'}</h2><p>{description || 'Try clearing your search query or switching back to All resources.'}</p><button className="secondary" onClick={reset}>Clear filters</button></section>; }
