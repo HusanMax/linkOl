@@ -9,3 +9,12 @@ client/dist/
 *.log
 .DS_Store
 coverage/
+
+# Large local media (store online, not in GitHub)
+client/public/books/**/*.mp3
+client/public/books/**/*.opus
+client/public/books/**/*.m4a
+
+client/public/books/**/*.mp3
+client/public/books/**/*.opus
+client/public/books/**/*.m4a
