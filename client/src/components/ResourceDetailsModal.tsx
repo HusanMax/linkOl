@@ -29,10 +29,10 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
         {resource.cover && <img src={resource.cover} alt={`${resource.title} cover`} className="book-modal-cover"/>}
         <div className="book-media-buttons">
           {(resource.author || resource.year) && <p className="book-byline">{resource.author}{resource.author && resource.year && ' · '}{resource.year}</p>}
-          <div className="book-file-status"><span className={resource.pdf ? 'available' : ''}><FileText size={14}/> PDF {resource.pdf ? 'mavjud' : 'yo‘q'}</span><span className={resource.audio ? 'available' : ''}><Headphones size={14}/> Audio {resource.audio ? 'mavjud' : 'yo‘q'}</span></div>
+          <div className="book-file-status"><span className={resource.pdf ? 'available' : ''}><FileText size={14}/> PDF {resource.pdf ? 'mavjud' : 'yo‘q'}</span><span className={resource.audio || resource.audioEmbed ? 'available' : ''}><Headphones size={14}/> Audio {resource.audio || resource.audioEmbed ? 'mavjud' : 'yo‘q'}</span></div>
           {resource.pdf && <div className="book-file-actions"><a className="primary" href={resource.pdf} target="_blank" rel="noopener noreferrer"><FileText size={17}/> O‘qishni boshlash</a><a className="secondary" href={resource.pdf} download><FileText size={16}/> PDF yuklash</a></div>}
-          {resource.audio && <div className="book-audio"><Headphones size={17}/><span>Audio kitob</span><audio controls preload="metadata" src={resource.audio}/></div>}
-          {!resource.pdf && !resource.audio && <p className="subtle">Bu kitob uchun hozircha PDF yoki audio fayl qo‘shilmagan.</p>}
+          {(resource.audio || resource.audioEmbed) && <div className="book-audio"><div className="book-audio-heading"><Headphones size={17}/><span>Audio kitob</span>{resource.audioEmbed && <a className="audio-external" href={resource.audioEmbed} target="_blank" rel="noopener noreferrer">Archive.org’da ochish</a>}</div>{resource.audio ? <audio controls preload="metadata" src={resource.audio}/> : <iframe className="archive-audio" src={resource.audioEmbed} width="560" height="384" frameBorder="0" title={`${resource.title} audio`} allow="autoplay; fullscreen" allowFullScreen/>}</div>}
+          {!resource.pdf && !resource.audio && !resource.audioEmbed && <p className="subtle">Bu kitob uchun hozircha PDF yoki audio fayl qo‘shilmagan.</p>}
         </div>
       </section>}
       <div className="details-url"><span>Havola</span><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.url}</a></div>

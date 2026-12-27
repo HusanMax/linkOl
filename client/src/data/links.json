@@ -2068,9 +2068,9 @@
     "resourceType": "book",
     "cover": "/books/48-laws-of-power/cover.png",
     "pdf": "/books/48-laws-of-power/book.pdf",
-    "audio": "/books/48-laws-of-power/audio.opus",
     "author": "Robert Greene",
-    "year": 1998
+    "year": 1998,
+    "audioEmbed": "https://archive.org/embed/hOKIMYATNING-48QOIDASI-AUDIO"
   },
   {
     "id": "book-local-psychology-of-money",
@@ -2171,8 +2171,7 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "author": "Deyl Karnegi",
-    "cover": "https://covers.openlibrary.org/b/isbn/9780671027032-M.jpg"
+    "author": "Deyl Karnegi"
   },
   {
     "id": "book-local-the-almanack-of-naval-ravikant",
@@ -2207,7 +2206,6 @@
     "resourceType": "book",
     "author": "Abdulloh ibn Muborak",
     "cover": "/books/savdogarlar-ustozi/cover.jpg",
-    "audio": "/books/savdogarlar-ustozi/audio.mp3",
     "pdf": "/books/savdogarlar-ustozi/book.pdf"
   },
   {
