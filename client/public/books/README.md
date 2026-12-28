@@ -1,13 +1,13 @@
 # Book assets
 
-Har bir kitobni alohida slug papkasiga joylang:
+Fayllar tartibli umumiy papkalarda saqlanadi:
 
 ```text
 books/
-└── kitob-slug/
-    ├── cover.webp
-    ├── audio.mp3   # ixtiyoriy
-    └── book.pdf    # ixtiyoriy
+├── covers/
+│   └── kitob-slug.jpg
+└── pdfs/
+    └── kitob-slug.pdf
 ```
 
-Masalan: `books/atomic-habits/cover.webp`.
+Masalan: `books/covers/atomic-habits.jpg` va `books/pdfs/atomic-habits.pdf`.

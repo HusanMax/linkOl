@@ -4,6 +4,7 @@ import { categoryStyle } from '../resourceColors';
 import { ResourceIcon } from './ResourceIcon';
 import { Dialog } from './LinkModal';
 import { writable, resourceTypeLabel, type Resource } from '../types';
+import { useState } from 'react';
 
 export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy }: {
   resource: Resource;
@@ -13,6 +14,7 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
   close: () => void;
   copy: (url: string) => void;
 }) {
+  const [audioLoaded, setAudioLoaded] = useState(false);
   return (
     <Dialog title={resource.title} close={close} className="resource-details-modal">
       <div className="details-meta">
@@ -31,7 +33,7 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
           {(resource.author || resource.year) && <p className="book-byline">{resource.author}{resource.author && resource.year && ' · '}{resource.year}</p>}
           <div className="book-file-status"><span className={resource.pdf ? 'available' : ''}><FileText size={14}/> PDF {resource.pdf ? 'mavjud' : 'yo‘q'}</span><span className={resource.audio || resource.audioEmbed ? 'available' : ''}><Headphones size={14}/> Audio {resource.audio || resource.audioEmbed ? 'mavjud' : 'yo‘q'}</span></div>
           {resource.pdf && <div className="book-file-actions"><a className="primary" href={resource.pdf} target="_blank" rel="noopener noreferrer"><FileText size={17}/> O‘qishni boshlash</a><a className="secondary" href={resource.pdf} download><FileText size={16}/> PDF yuklash</a></div>}
-          {(resource.audio || resource.audioEmbed) && <div className="book-audio"><div className="book-audio-heading"><Headphones size={17}/><span>Audio kitob</span>{resource.audioEmbed && <a className="audio-external" href={resource.audioEmbed} target="_blank" rel="noopener noreferrer">Archive.org’da ochish</a>}</div>{resource.audio ? <audio controls preload="metadata" src={resource.audio}/> : <iframe className="archive-audio" src={resource.audioEmbed} width="560" height="384" frameBorder="0" title={`${resource.title} audio`} allow="autoplay; fullscreen" allowFullScreen/>}</div>}
+          {(resource.audio || resource.audioEmbed) && <div className="book-audio"><div className="book-audio-heading"><Headphones size={17}/><span>Audio kitob</span>{resource.audioEmbed && <a className="audio-external" href={resource.audioEmbed} target="_blank" rel="noopener noreferrer">Archive.org’da ochish</a>}</div>{resource.audio ? <audio controls preload="metadata" src={resource.audio}/> : <div className="audio-frame-wrap">{!audioLoaded && <div className="audio-skeleton"><span className="skeleton-pulse"/>Audio yuklanmoqda…</div>}<iframe className="archive-audio" src={resource.audioEmbed} width="560" height="30" frameBorder="0" title={`${resource.title} audio`} allow="autoplay; fullscreen" allowFullScreen onLoad={() => setAudioLoaded(true)}/></div>}</div>}
           {!resource.pdf && !resource.audio && !resource.audioEmbed && <p className="subtle">Bu kitob uchun hozircha PDF yoki audio fayl qo‘shilmagan.</p>}
         </div>
       </section>}

@@ -1885,8 +1885,8 @@
   {
     "id": "book-local-atomic-habits",
     "title": "Atomic Habits",
-    "url": "/books/atomic-habits/book.pdf",
-    "description": "Kichik, izchil odatlar orqali katta va barqaror natijalarga erishish usullarini tushuntiradi.",
+    "url": "/books/pdfs/atomic-habits.pdf",
+    "description": "Yaxshi odatlarni shakllantirish va yomon odatlarni tark etish uchun kichik o‘zgarishlar, habit stacking va ikki daqiqalik qoida kabi amaliy usullarni beradi.",
     "category": "Learning",
     "tags": [
       "book",
@@ -1895,16 +1895,17 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/atomic-habits/cover.jpg",
-    "pdf": "/books/atomic-habits/book.pdf",
+    "cover": "/books/covers/atomic-habits.jpg",
+    "pdf": "/books/pdfs/atomic-habits.pdf",
     "author": "James Clear",
-    "year": 2018
+    "year": 2018,
+    "audioEmbed": "https://archive.org/embed/atmoic-habits-ozbek-tilida-toliq-odat-haqida-judayam-kuchli"
   },
   {
     "id": "book-local-cant-hurt-me",
     "title": "Can’t Hurt Me",
     "url": "/books/cant-hurt-me/book.pdf",
-    "description": "Qiyinchiliklarni yengish, iroda va ruhiy chidamlilikni kuchaytirish haqidagi shaxsiy tajriba.",
+    "description": "David Goggins o‘z hayoti orqali ruhiy chidamlilik, intizom va jismoniy chegaralarni kengaytirish tajribasini bayon qiladi.",
     "category": "Learning",
     "tags": [
       "book",
@@ -1913,15 +1914,16 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/cant-hurt-me/cover.jpg",
+    "cover": "/books/covers/cant-hurt-me.jpg",
     "author": "David Goggins",
-    "year": 2018
+    "year": 2018,
+    "pdf": "/books/pdfs/cant-hurt-me.pdf"
   },
   {
     "id": "book-local-deep-work",
     "title": "Deep Work",
     "url": "/books/deep-work/book.pdf",
-    "description": "Diqqatni chalg‘itmasdan chuqur ishlash va murakkab vazifalarni samarali bajarish metodlari.",
+    "description": "Cal Newport chalg‘ituvchilarsiz yuqori diqqat bilan ishlashni rivojlantirish va murakkab bilim ishlarini samarali bajarish usullarini tushuntiradi.",
     "category": "Learning",
     "tags": [
       "book",
@@ -1930,9 +1932,11 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/deep-work/cover.jpg",
+    "cover": "/books/covers/deep-work.jpg",
     "author": "Cal Newport",
-    "year": 2016
+    "year": 2016,
+    "pdf": "/books/pdfs/deep-work.pdf",
+    "audioEmbed": "https://archive.org/embed/diqqat-kel-nyuport-uz?start=6"
   },
   {
     "id": "book-local-dinimizni-organamiz",
@@ -1947,7 +1951,7 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/dinimizni-organamiz/cover.jpg",
+    "cover": "/books/covers/dinimizni-organamiz.jpg",
     "author": "Muhammad Sodiq Muhammad Yusuf",
     "year": 2010
   },
@@ -1964,9 +1968,10 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/educated/cover.jpg",
+    "cover": "/books/covers/educated.jpg",
     "author": "Tara Westover",
-    "year": 2018
+    "year": 2018,
+    "pdf": "/books/pdfs/educated.pdf"
   },
   {
     "id": "book-local-fotimaning-bolasi",
@@ -1981,9 +1986,10 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/fotimaning-bolasi/cover.png",
+    "cover": "/books/covers/fotimaning-bolasi.png",
     "author": "O‘tkir Hoshimov",
-    "year": 1980
+    "year": 1980,
+    "audioEmbed": "https://archive.org/embed/josim-al-umron-fotimaning-bolasi-audiokitob-uz"
   },
   {
     "id": "book-local-iymon-kitobi",
@@ -1998,7 +2004,7 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/iymon-kitobi/cover.png",
+    "cover": "/books/covers/iymon-kitobi.png",
     "author": "Imam al-Bukhari",
     "year": 2010
   },
@@ -2006,7 +2012,7 @@
     "id": "book-local-mans-search-for-meaning",
     "title": "Man’s Search for Meaning",
     "url": "/books/mans-search-for-meaning/book.pdf",
-    "description": "Og‘ir sinovlar ichida ma’no topish va inson ruhining bardoshliligi haqida psixologik asar.",
+    "description": "Muallifning konslagerdagi tajribasi va logoterapiya asosida inson og‘ir sharoitlarda ham ma’no topishi mumkinligi haqida asar.",
     "category": "Psychology",
     "tags": [
       "book",
@@ -2015,9 +2021,10 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/mans-search-for-meaning/cover.jpeg",
+    "cover": "/books/covers/mans-search-for-meaning.jpeg",
     "author": "Viktor E. Frankl",
-    "year": 1946
+    "year": 1946,
+    "pdf": "/books/pdfs/mans-search-for-meaning.pdf"
   },
   {
     "id": "book-local-mukammal-saodat-yoli",
@@ -2032,7 +2039,7 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/mukammal-saodat-yoli/cover.jpg",
+    "cover": "/books/covers/mukammal-saodat-yoli.jpg",
     "author": "Abdulla Qodiriy",
     "year": 2015
   },
@@ -2049,15 +2056,16 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/tasodifga-aldanganlar/cover.jpeg",
+    "cover": "/books/covers/tasodifga-aldanganlar.jpeg",
     "author": "Nassim Nicholas Taleb",
-    "year": 2007
+    "year": 2007,
+    "pdf": "/books/pdfs/tasodifga-aldanganlar.pdf"
   },
   {
     "id": "book-local-48-laws-of-power",
     "title": "The 48 Laws of Power",
-    "url": "/books/48-laws-of-power/book.pdf",
-    "description": "Strategiya, ta’sir va insonlar bilan munosabatlardagi kuch dinamikalarini tahlil qiluvchi kitob.",
+    "url": "/books/pdfs/48-laws-of-power.pdf",
+    "description": "Robert Greene tarixiy misollar asosida kuch, ta’sir va strategik munosabatlar haqida 48 ta qoida va kuzatuvni taqdim etadi.",
     "category": "Business & Economics",
     "tags": [
       "book",
@@ -2066,8 +2074,8 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/48-laws-of-power/cover.png",
-    "pdf": "/books/48-laws-of-power/book.pdf",
+    "cover": "/books/covers/48-laws-of-power.png",
+    "pdf": "/books/pdfs/48-laws-of-power.pdf",
     "author": "Robert Greene",
     "year": 1998,
     "audioEmbed": "https://archive.org/embed/hOKIMYATNING-48QOIDASI-AUDIO"
@@ -2076,7 +2084,7 @@
     "id": "book-local-psychology-of-money",
     "title": "The Psychology of Money",
     "url": "/books/psychology-of-money/book.pdf",
-    "description": "Pulga munosabat, tejash, investitsiya va moliyaviy qarorlarning psixologik tomonlarini tushuntiradi.",
+    "description": "Morgan Housel pulga munosabat va moliyaviy qarorlarni 19 ta qisqa hikoya orqali tushuntiradi; asosiy mavzular jamg‘arma, investitsiya va xulq-atvordir.",
     "category": "Business & Economics",
     "tags": [
       "book",
@@ -2085,9 +2093,11 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/psychology-of-money/cover.jpg",
+    "cover": "/books/covers/psychology-of-money.jpg",
     "author": "Morgan Housel",
-    "year": 2020
+    "year": 2020,
+    "pdf": "/books/pdfs/psychology-of-money.pdf",
+    "audioEmbed": "https://archive.org/embed/morgan-hauzel-pul-psixologiyasi-audiokitob-uz?start=180"
   },
   {
     "id": "book-local-vasatiya-hayot-yoli",
@@ -2102,7 +2112,7 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "cover": "/books/vasatiya-hayot-yoli/cover.jpg",
+    "cover": "/books/covers/vasatiya-hayot-yoli.jpg",
     "author": "Muhammad Sodiq Muhammad Yusuf",
     "year": 2012
   },
@@ -2121,7 +2131,9 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "George Orwell",
-    "cover": "/books/1984/cover.jpg"
+    "cover": "/books/covers/1984.jpg",
+    "pdf": "/books/pdfs/1984.pdf",
+    "audioEmbed": "https://archive.org/embed/jorj-oruell-1984-audiokitob-uz?start=33"
   },
   {
     "id": "book-local-make-time",
@@ -2138,7 +2150,8 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Jake Knapp, John Zeratsky",
-    "cover": "/books/make-time/cover.jpeg"
+    "cover": "/books/covers/make-time.jpeg",
+    "pdf": "/books/pdfs/make-time.pdf"
   },
   {
     "id": "book-local-meditasiyalar",
@@ -2155,7 +2168,8 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Mark Avreliy",
-    "cover": "/books/meditations/cover.png"
+    "cover": "/books/covers/meditasiyalar.png",
+    "pdf": "/books/pdfs/meditasiyalar.pdf"
   },
   {
     "id": "book-local-qanday-qilib-do-st-orttirish-va-odamlarga-ta-sir-o-tkazish",
@@ -2171,13 +2185,16 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "author": "Deyl Karnegi"
+    "author": "Deyl Karnegi",
+    "pdf": "/books/pdfs/dost-ortirish.pdf",
+    "cover": "/books/covers/dost-ortirish.jpg",
+    "audioEmbed": "https://archive.org/embed/o-deyl-karnegi-dost-orttirish-audiokitob-uz"
   },
   {
     "id": "book-local-the-almanack-of-naval-ravikant",
     "title": "The Almanack of Naval Ravikant",
     "url": "https://covers.openlibrary.org/b/isbn/9781544526231-M.jpg",
-    "description": "Boylik, qarorlar va xotirjam hayot haqidagi Naval Ravikant g‘oyalari.",
+    "description": "Naval Ravikantning boylik yaratish, qarorlar va uzoq muddatli baxt haqidagi fikrlari Eric Jorgenson tomonidan jamlangan to‘plam.",
     "category": "Business & Economics",
     "tags": [
       "book",
@@ -2188,13 +2205,14 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Eric Jorgenson",
-    "cover": "/books/the-almanack-of-naval-ravikant/cover.jpg"
+    "cover": "/books/covers/the-almanack-of-naval-ravikant.jpg",
+    "pdf": "/books/pdfs/the-almanack-of-naval-ravikant.pdf"
   },
   {
     "id": "book-local-savdogarlar-ustozi",
     "title": "Savdogarlar Ustozi",
     "url": "https://covers.openlibrary.org/b/isbn/9789943000000-M.jpg",
-    "description": "Savdo odobi, halollik va tadbirkorlik axloqi haqida ma’rifiy kitob.",
+    "description": "Abdulloh ibn Muborakning halolligi, taqvosi va tijoratdagi odoblarini yorituvchi ma’rifiy risola.",
     "category": "Religion",
     "tags": [
       "book",
@@ -2204,15 +2222,15 @@
     "isPinned": false,
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
-    "author": "Abdulloh ibn Muborak",
-    "cover": "/books/savdogarlar-ustozi/cover.jpg",
-    "pdf": "/books/savdogarlar-ustozi/book.pdf"
+    "author": "Axadquli Xolmuhammad o‘g‘li",
+    "cover": "/books/covers/savdogarlar-ustozi.jpg",
+    "pdf": "/books/pdfs/savdogarlar-ustozi.pdf"
   },
   {
     "id": "book-local-madaminbek-qonli-gullar-vodiysi",
     "title": "Madaminbek: Qonli gullar vodiysi",
     "url": "https://covers.openlibrary.org/b/isbn/9789943000001-M.jpg",
-    "description": "Madaminbek hayoti va tarixiy davr voqealarini yorituvchi asar.",
+    "description": "XX asr boshidagi Turkiston va istiqlol harakati fonida Madaminbek taqdiri tasvirlangan tarixiy roman.",
     "category": "History",
     "tags": [
       "book",
@@ -2223,13 +2241,15 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Baxtiyor Abdug‘afur",
-    "cover": "/books/madaminbek-qonli-gullar-vodiysi/cover.png"
+    "cover": "/books/covers/madaminbek-qonli-gullar-vodiysi.png",
+    "pdf": "/books/pdfs/madaminbek-qonli-gullar-vodiysi.pdf",
+    "audioEmbed": "https://archive.org/embed/baxtiyor-abdugafur-qonli-gullar-vodiysi-audiokitob-uz"
   },
   {
     "id": "book-local-tazkirat-ul-avliyo",
     "title": "Tazkirat ul-avliyo",
     "url": "https://covers.openlibrary.org/b/isbn/9780140445641-M.jpg",
-    "description": "Mashhur avliyolar hayoti va ibratli hikoyalar jamlangan mumtoz asar.",
+    "description": "Tasavvuf shayxlari va avliyolar hayoti, hikmatlari hamda sabr, shukr, tavakkul kabi ma’naviy mavzular bayon qilingan mumtoz asar.",
     "category": "Religion",
     "tags": [
       "book",
@@ -2240,7 +2260,7 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Farididdin Attor",
-    "cover": "/books/tazkirat-ul-avliyo/cover.jpg"
+    "cover": "/books/covers/tazkirat-ul-avliyo.jpg"
   },
   {
     "id": "book-local-diniy-ilmlarni-o-rganish",
@@ -2257,7 +2277,7 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Abdulaziz Mansur",
-    "cover": "/books/diniy-ilmlarni-organish/cover.png"
+    "cover": "/books/covers/diniy-ilmlarni-organish.png"
   },
   {
     "id": "book-local-tafsiri-hilol",
@@ -2274,7 +2294,7 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Shayx Muhammad Sodiq Muhammad Yusuf",
-    "cover": "/books/tafsiri-hilol/cover.jpg"
+    "cover": "/books/covers/tafsiri-hilol.jpg"
   },
   {
     "id": "book-local-hadis-va-hayot",
@@ -2291,6 +2311,96 @@
     "createdAt": "2026-12-27T00:00:00.000Z",
     "resourceType": "book",
     "author": "Shayx Muhammad Sodiq Muhammad Yusuf",
-    "cover": "/books/hadis-va-hayot/cover.jpg"
+    "cover": "/books/covers/hadis-va-hayot.jpg"
+  },
+  {
+    "id": "book-local-think-and-grow-rich",
+    "title": "Think and Grow Rich",
+    "url": "https://www.penguinrandomhouse.com/books/",
+    "description": "Maqsad, qat’iyat va boylikka olib boradigan fikrlash tamoyillarini tushuntiruvchi klassik kitob.",
+    "category": "Business & Economics",
+    "tags": [
+      "book",
+      "business & economics",
+      "napoleon hill"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Napoleon Hill",
+    "cover": "/books/covers/think-and-grow-rich.jpg",
+    "pdf": "/books/pdfs/think-and-grow-rich.pdf"
+  },
+  {
+    "id": "book-local-mindset-the-new-psychology-of-success",
+    "title": "Mindset: The New Psychology of Success",
+    "url": "https://www.penguinrandomhouse.com/books/",
+    "description": "Qobiliyatlarni o‘zgarmas emas, rivojlanadigan deb ko‘rish — growth mindset — g‘oyasini tushuntiradi.",
+    "category": "Psychology",
+    "tags": [
+      "book",
+      "psychology",
+      "carol s. dweck"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Carol S. Dweck",
+    "cover": "/books/covers/mindset-the-new-psychology-of-success.jpeg",
+    "pdf": "/books/pdfs/mindset-the-new-psychology-of-success-dweck.pdf"
+  },
+  {
+    "id": "book-local-principles-life-and-work",
+    "title": "Principles: Life and Work",
+    "url": "https://www.principles.com/",
+    "description": "Hayot va ishda qaror qabul qilish, tizimli fikrlash va prinsiplar asosida ishlash yondashuvi.",
+    "category": "Business & Economics",
+    "tags": [
+      "book",
+      "business & economics",
+      "ray dalio"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Ray Dalio",
+    "cover": "/books/covers/principles-life-and-work.png",
+    "pdf": "/books/pdfs/principles-life-and-work.pdf"
+  },
+  {
+    "id": "book-local-how-to-stop-worrying-and-start-living",
+    "title": "How to Stop Worrying and Start Living",
+    "url": "https://www.dalecarnegie.com/",
+    "description": "Tashvishlarni boshqarish, hozirgi kunga e’tibor berish va amaliy muammolarni hal qilish usullari.",
+    "category": "Learning",
+    "tags": [
+      "book",
+      "learning",
+      "dale carnegie"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Dale Carnegie",
+    "cover": "/books/covers/how-to-stop-worrying-and-start-living.jpg",
+    "pdf": "/books/pdfs/how-to-stop-worrying-and-start-living.pdf"
+  },
+  {
+    "id": "book-local-the-subtle-art-of-not-giving-a-f-ck",
+    "title": "Beparvolikning nozik san’ati",
+    "url": "https://markmanson.net/books/subtle-art",
+    "description": "Keraksiz tashvishlardan voz kechish, muammolarni qabul qilish va muhim qadriyatlarni tanlash haqida zamonaviy psixologik esse.",
+    "category": "Psychology",
+    "tags": [
+      "book",
+      "psychology",
+      "mark manson"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "book",
+    "author": "Mark Manson",
+    "cover": "/books/covers/beparvolikning-nozik-sanati.png",
+    "pdf": "/books/pdfs/beparvolikning-nozik-sanati.pdf"
   }
 ]
