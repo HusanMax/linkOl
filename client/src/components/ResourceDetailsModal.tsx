@@ -1,4 +1,4 @@
-import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2, Headphones, FileText } from 'lucide-react';
+import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2, Headphones, FileText, BookOpenText } from 'lucide-react';
 import { ResourceTags } from './ResourceTags';
 import { categoryStyle } from '../resourceColors';
 import { ResourceIcon } from './ResourceIcon';
@@ -22,6 +22,7 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
         <span className="details-category" style={categoryStyle(resource.category)}><Tag size={15}/>{resource.category}</span>
         <span className="details-domain"><Globe size={16}/>{(() => { try { return new URL(resource.url, window.location.origin).host; } catch { return 'Local file'; } })()}</span>
       </div>
+      {resource.resourceType === 'book' && <div className="book-modal-heading"><span className="book-modal-icon"><BookOpenText size={21}/></span><span className="book-modal-kicker">BOOK DETAILS</span></div>}
       <section className="details-description" aria-label="Resurs haqida">
         <h3>{resource.resourceType === 'book' ? 'Kitob haqida' : 'Resurs haqida'}</h3>
         <p>{resource.description}</p>

@@ -36,7 +36,7 @@ function BookShelfRow({ category, books, tone, showDetails }: { category: string
   return <section className={`book-shelf shelf-${tone}`} aria-label={`${category} books`}>
     <header className="book-shelf-header">
       <div><h2>{category}</h2><span>{books.length} {books.length === 1 ? 'book' : 'books'}</span></div>
-      <div className="book-shelf-arrows"><button aria-label="Previous books page" disabled={page === 0} onClick={() => setPage(current => Math.max(0, current - 1))}><ChevronLeft size={18}/></button><button aria-label="Next books page" disabled={page >= pageCount - 1} onClick={() => setPage(current => Math.min(pageCount - 1, current + 1))}><ChevronRight size={18}/></button></div>
+      <div className="book-shelf-arrows"><button className="shelf-page-button" aria-label="Previous books page" title="Oldingi kitoblar" disabled={page === 0} onClick={() => setPage(current => Math.max(0, current - 1))}><ChevronLeft size={16}/><span>Oldingi</span></button><button className="shelf-page-button next" aria-label="Next books page" title="Keyingi kitoblar" disabled={page >= pageCount - 1} onClick={() => setPage(current => Math.min(pageCount - 1, current + 1))}><span>Keyingi</span><ChevronRight size={16}/></button></div>
     </header>
     <div className="book-shelf-stage">
     <div className="book-shelf-track" key={page} onWheel={handleWheel}>

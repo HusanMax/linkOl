@@ -754,51 +754,6 @@
     "resourceType": "telegram"
   },
   {
-    "id": "movie-interstellar",
-    "title": "Interstellar",
-    "url": "https://www.imdb.com/title/tt0816692/",
-    "description": "Kosmos, vaqt va insoniyat kelajagi haqidagi epik ilmiy-fantastik film. Film haqida batafsil ma’lumot IMDb’da.",
-    "category": "Entertainment",
-    "tags": [
-      "movie",
-      "sci-fi",
-      "imdb"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "movie"
-  },
-  {
-    "id": "movie-inception",
-    "title": "Inception",
-    "url": "https://www.imdb.com/title/tt1375666/",
-    "description": "Tushlar ichidagi tushlar va g‘oya kuchi haqida Nolan rejissyorligidagi mashhur triller.",
-    "category": "Entertainment",
-    "tags": [
-      "movie",
-      "thriller",
-      "imdb"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "movie"
-  },
-  {
-    "id": "movie-matrix",
-    "title": "The Matrix",
-    "url": "https://www.imdb.com/title/tt0133093/",
-    "description": "Reallik, tanlov va sun’iy olam haqidagi kiberpank klassikasi. Aktyorlar va sharhlar IMDb’da.",
-    "category": "Entertainment",
-    "tags": [
-      "movie",
-      "cyberpunk",
-      "classic"
-    ],
-    "isPinned": false,
-    "createdAt": "2026-12-23T00:00:00.000Z",
-    "resourceType": "movie"
-  },
-  {
     "id": "telegram-samarbadriddinov",
     "title": "Sammi va Sammi Agency",
     "url": "https://t.me/samarbadriddinov",
@@ -2078,7 +2033,7 @@
     "pdf": "/books/pdfs/48-laws-of-power.pdf",
     "author": "Robert Greene",
     "year": 1998,
-    "audioEmbed": "https://archive.org/embed/hOKIMYATNING-48QOIDASI-AUDIO"
+    "audioEmbed": "https://archive.org/embed/o-robert-grin-hokimiyatning-48-qonuni-audiokitob-uz"
   },
   {
     "id": "book-local-psychology-of-money",
@@ -2329,7 +2284,8 @@
     "resourceType": "book",
     "author": "Napoleon Hill",
     "cover": "/books/covers/think-and-grow-rich.jpg",
-    "pdf": "/books/pdfs/think-and-grow-rich.pdf"
+    "pdf": "/books/pdfs/think-and-grow-rich.pdf",
+    "audioEmbed": "https://archive.org/embed/napoleon-xill-oyla-va-boy-bol-audiokitob-uz"
   },
   {
     "id": "book-local-mindset-the-new-psychology-of-success",
@@ -2402,5 +2358,29 @@
     "author": "Mark Manson",
     "cover": "/books/covers/beparvolikning-nozik-sanati.png",
     "pdf": "/books/pdfs/beparvolikning-nozik-sanati.pdf"
+  },
+  {
+    "id": "movie-the-hunt-jagten", "title": "The Hunt (Jagten)", "url": "https://www.imdb.com/title/tt2106476/", "image": "https://www.impawards.com/intl/denmark/2012/posters/jagten.jpg", "description": "Jamiyat psixologiyasi va mish-mishlarning xavfi haqida kuchli psixologik drama.", "category": "Thriller", "tags": ["movies", "psychological", "thriller"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2012"
+  },
+  {
+    "id": "movie-the-sixth-sense", "title": "The Sixth Sense", "url": "https://www.imdb.com/title/tt0167404/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPY2oXKdjpfUis3haEBw0mn1bORx2bdXSsBN4UTQPj8XAWfl-vblpmPDoh&s=10", "description": "O'lganlarni ko'ra oladigan bola va unga yordam beruvchi psixolog haqidagi mashhur psixologik triller.", "category": "Drama", "tags": ["psychological", "thriller", "movies"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "1999"
+  },
+  {
+    "id": "movie-the-boondocks", "title": "The Boondocks", "url": "https://www.imdb.com/title/tt0373732/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxnZQqPtxinbzJqwLwEjWXTA8yPBs9pwuOV6xEudHpeD0EcvWERpqO4F4&s=10", "description": "Ikki aka-uka, zamonaviy jamiyat va madaniyat to'qnashuvlarini o'tkir satira bilan ochib beruvchi animatsion serial.", "category": "Animation", "tags": ["animation", "comedy", "series"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2008"
+  },
+  {
+    "id": "movie-the-wash", "title": "The Wash", "url": "https://www.imdb.com/title/tt0297284/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa3buAtKOlYaVEZRXs0CZiQ7DaxKI653bJQ2lPv9rd3f65EwXLIsOBnf8&s=10", "description": "Avtomoykada ishlaydigan ikki do'stning kulgili sarguzashtlari haqida komediya.", "category": "Comedy", "tags": ["movies", "cinema"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2001"
+  },
+  {
+    "id": "movie-dexter", "title": "Dexter", "url": "https://www.imdb.com/title/tt0773262/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uYMCgEAG26gsS3E4AoOKRC59d9SaMr_gIcQlWQfjnw&s=10", "description": "Mayami politsiyasidagi qon tahlilchisi va yashirincha jinoyatchilarni jazolovchi Dexter Morgan haqida serial.", "category": "Drama", "tags": ["series", "cinema", "movies"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2006"
+  },
+  {
+    "id": "movie-friday", "title": "Friday", "url": "https://www.imdb.com/title/tt0113118/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7gMaEKCVrprQUYPEWvSGtNVYzZ6sS8_dVmrGiXDdoW8Z6fHZWCivmgVD3&s=10", "description": "Kreyg va Smokining oddiy juma kuni kutilmagan kulgili sarguzashtga aylanadi.", "category": "Comedy", "tags": ["cinema", "movies"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "1995"
+  },
+  {
+    "id": "movie-john-wick", "title": "John Wick", "url": "https://www.imdb.com/title/tt2911666/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOuNFh2wBNx0WyFWL05nOHzOjbYEukVB350ZMnw8sPLNMBw-gCi7BWh68&s=10", "description": "Nafaqadagi afsonaviy qotilning qasos uchun jinoyat olamiga qaytishi haqidagi jangari film.", "category": "Action", "tags": ["cinema", "movies", "thriller"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2014"
+  },
+  {
+    "id": "movie-mr-robot", "title": "Mr. Robot", "url": "https://www.imdb.com/title/tt4158110/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvmNuyrIsDsYZO2anM-dUvt1PdXE5KNKU1LVfxnXbwxg&s=10", "description": "Kiberxavfsizlik mutaxassisi Elliotning yirik korporatsiyalarga qarshi xakerlik kurashi haqidagi psixologik triller.", "category": "Thriller", "tags": ["movies", "cinema", "series"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2019"
   }
 ]
