@@ -1,4 +1,4 @@
-import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2, Headphones, FileText, BookOpenText } from 'lucide-react';
+import { ArrowUpRight, Copy, Globe, Tag, Pencil, Trash2, Headphones, FileText, BookOpenText, Languages } from 'lucide-react';
 import { ResourceTags } from './ResourceTags';
 import { categoryStyle } from '../resourceColors';
 import { ResourceIcon } from './ResourceIcon';
@@ -42,6 +42,7 @@ export function ResourceDetailsModal({ resource, close, copy, edit, remove, busy
       {writable && <div className="details-management" aria-label="Resursni boshqarish"><button className="secondary" disabled={busy} onClick={() => edit(resource)}><Pencil size={16}/>Tahrirlash</button><button className="secondary danger" disabled={busy} onClick={() => remove(resource)}><Trash2 size={16}/>O‘chirish</button></div>}
       <footer className="details-actions">
         <button className="secondary" onClick={() => copy(resource.url)}><Copy size={17}/>Havolani nusxalash</button>
+        {resource.resourceType === 'movie' && <a className="secondary" href={`https://www.google.com/search?q=${encodeURIComponent(`${resource.title} o'zbek tilida tarjima`)}`} target="_blank" rel="noopener noreferrer"><Languages size={17}/>O‘zbekchasini qidirish</a>}
         {resource.resourceType !== 'book' && <a className="primary" href={resource.url} target="_blank" rel="noopener noreferrer">{resource.resourceType === 'github' ? 'Repozitoriyga o‘tish' : resource.resourceType === 'movie' ? 'Filmni ochish' : resource.resourceType === 'youtube' ? 'YouTube’da ochish' : resource.resourceType === 'telegram' ? 'Telegram’da ochish' : 'Saytga o‘tish'}<ArrowUpRight size={20}/></a>}
       </footer>
     </Dialog>

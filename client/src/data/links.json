@@ -2360,27 +2360,150 @@
     "pdf": "/books/pdfs/beparvolikning-nozik-sanati.pdf"
   },
   {
-    "id": "movie-the-hunt-jagten", "title": "The Hunt (Jagten)", "url": "https://www.imdb.com/title/tt2106476/", "image": "https://www.impawards.com/intl/denmark/2012/posters/jagten.jpg", "description": "Jamiyat psixologiyasi va mish-mishlarning xavfi haqida kuchli psixologik drama.", "category": "Thriller", "tags": ["movies", "psychological", "thriller"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2012"
+    "id": "movie-the-hunt-jagten",
+    "title": "The Hunt (Jagten)",
+    "url": "https://www.imdb.com/title/tt2106476/",
+    "image": "https://www.impawards.com/intl/denmark/2012/posters/jagten.jpg",
+    "description": "Jamiyat psixologiyasi va mish-mishlarning xavfi haqida kuchli psixologik drama.",
+    "category": "Thriller",
+    "tags": [
+      "movies",
+      "psychological",
+      "thriller"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2012"
   },
   {
-    "id": "movie-the-sixth-sense", "title": "The Sixth Sense", "url": "https://www.imdb.com/title/tt0167404/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPY2oXKdjpfUis3haEBw0mn1bORx2bdXSsBN4UTQPj8XAWfl-vblpmPDoh&s=10", "description": "O'lganlarni ko'ra oladigan bola va unga yordam beruvchi psixolog haqidagi mashhur psixologik triller.", "category": "Drama", "tags": ["psychological", "thriller", "movies"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "1999"
+    "id": "movie-the-sixth-sense",
+    "title": "The Sixth Sense",
+    "url": "https://www.imdb.com/title/tt0167404/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPY2oXKdjpfUis3haEBw0mn1bORx2bdXSsBN4UTQPj8XAWfl-vblpmPDoh&s=10",
+    "description": "O'lganlarni ko'ra oladigan bola va unga yordam beruvchi psixolog haqidagi mashhur psixologik triller.",
+    "category": "Drama",
+    "tags": [
+      "psychological",
+      "thriller",
+      "movies"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "1999"
   },
   {
-    "id": "movie-the-boondocks", "title": "The Boondocks", "url": "https://www.imdb.com/title/tt0373732/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxnZQqPtxinbzJqwLwEjWXTA8yPBs9pwuOV6xEudHpeD0EcvWERpqO4F4&s=10", "description": "Ikki aka-uka, zamonaviy jamiyat va madaniyat to'qnashuvlarini o'tkir satira bilan ochib beruvchi animatsion serial.", "category": "Animation", "tags": ["animation", "comedy", "series"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2008"
+    "id": "movie-the-boondocks",
+    "title": "The Boondocks",
+    "url": "https://www.imdb.com/title/tt0373732/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxnZQqPtxinbzJqwLwEjWXTA8yPBs9pwuOV6xEudHpeD0EcvWERpqO4F4&s=10",
+    "description": "Huey va Riley Freeman ismli aka-ukalarning jamiyat, siyosat va madaniyatni o'tkir satira bilan yorituvchi animatsion seriali.",
+    "category": "Animation", "tags": ["animation", "comedy", "series"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2008"
   },
   {
-    "id": "movie-the-wash", "title": "The Wash", "url": "https://www.imdb.com/title/tt0297284/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa3buAtKOlYaVEZRXs0CZiQ7DaxKI653bJQ2lPv9rd3f65EwXLIsOBnf8&s=10", "description": "Avtomoykada ishlaydigan ikki do'stning kulgili sarguzashtlari haqida komediya.", "category": "Comedy", "tags": ["movies", "cinema"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2001"
+    "id": "movie-dexter",
+    "title": "Dexter",
+    "url": "https://www.imdb.com/title/tt0773262/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uYMCgEAG26gsS3E4AoOKRC59d9SaMr_gIcQlWQfjnw&s=10",
+    "description": "Mayami politsiyasidagi qon tahlilchisi va yashirincha jinoyatchilarni jazolovchi Dexter Morgan haqida serial.",
+    "category": "Drama",
+    "tags": [
+      "series",
+      "cinema",
+      "movies"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2006"
   },
   {
-    "id": "movie-dexter", "title": "Dexter", "url": "https://www.imdb.com/title/tt0773262/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3uYMCgEAG26gsS3E4AoOKRC59d9SaMr_gIcQlWQfjnw&s=10", "description": "Mayami politsiyasidagi qon tahlilchisi va yashirincha jinoyatchilarni jazolovchi Dexter Morgan haqida serial.", "category": "Drama", "tags": ["series", "cinema", "movies"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2006"
+    "id": "movie-friday",
+    "title": "Friday",
+    "url": "https://www.imdb.com/title/tt0113118/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7gMaEKCVrprQUYPEWvSGtNVYzZ6sS8_dVmrGiXDdoW8Z6fHZWCivmgVD3&s=10",
+    "description": "Kreyg va Smokining oddiy juma kuni kutilmagan kulgili sarguzashtga aylanadi.",
+    "category": "Comedy",
+    "tags": [
+      "cinema",
+      "movies"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "1995"
   },
   {
-    "id": "movie-friday", "title": "Friday", "url": "https://www.imdb.com/title/tt0113118/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7gMaEKCVrprQUYPEWvSGtNVYzZ6sS8_dVmrGiXDdoW8Z6fHZWCivmgVD3&s=10", "description": "Kreyg va Smokining oddiy juma kuni kutilmagan kulgili sarguzashtga aylanadi.", "category": "Comedy", "tags": ["cinema", "movies"], "isPinned": false, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "1995"
+    "id": "movie-john-wick",
+    "title": "John Wick",
+    "url": "https://www.imdb.com/title/tt2911666/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOuNFh2wBNx0WyFWL05nOHzOjbYEukVB350ZMnw8sPLNMBw-gCi7BWh68&s=10",
+    "description": "Nafaqadagi afsonaviy qotilning qasos uchun jinoyat olamiga qaytishi haqidagi jangari film.",
+    "category": "Action",
+    "tags": [
+      "cinema",
+      "movies",
+      "thriller"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2014"
   },
   {
-    "id": "movie-john-wick", "title": "John Wick", "url": "https://www.imdb.com/title/tt2911666/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOuNFh2wBNx0WyFWL05nOHzOjbYEukVB350ZMnw8sPLNMBw-gCi7BWh68&s=10", "description": "Nafaqadagi afsonaviy qotilning qasos uchun jinoyat olamiga qaytishi haqidagi jangari film.", "category": "Action", "tags": ["cinema", "movies", "thriller"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2014"
+    "id": "movie-mr-robot",
+    "title": "Mr. Robot",
+    "url": "https://www.imdb.com/title/tt4158110/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvmNuyrIsDsYZO2anM-dUvt1PdXE5KNKU1LVfxnXbwxg&s=10",
+    "description": "Kiberxavfsizlik mutaxassisi Elliotning yirik korporatsiyalarga qarshi xakerlik kurashi haqidagi psixologik triller.",
+    "category": "Thriller",
+    "tags": [
+      "movies",
+      "cinema",
+      "series"
+    ],
+    "isPinned": true,
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2019"
   },
   {
-    "id": "movie-mr-robot", "title": "Mr. Robot", "url": "https://www.imdb.com/title/tt4158110/", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvmNuyrIsDsYZO2anM-dUvt1PdXE5KNKU1LVfxnXbwxg&s=10", "description": "Kiberxavfsizlik mutaxassisi Elliotning yirik korporatsiyalarga qarshi xakerlik kurashi haqidagi psixologik triller.", "category": "Thriller", "tags": ["movies", "cinema", "series"], "isPinned": true, "createdAt": "2026-12-28T00:00:00.000Z", "resourceType": "movie", "year": "2019"
-  }
+    "id": "movie-brothers-2009",
+    "title": "Brothers",
+    "url": "https://www.imdb.com/title/tt0765010/",
+    "image": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p182461_p_v8_an.jpg",
+    "description": "Afg'onistonda xizmat qilayotgan kapitan Sam Cahill vertolyoti urib tushirilgach, halok bo'lgan deb hisoblanadi. Uning akasi Tommy oilaga yordam beradi, ammo Sam qaytganida urush jarohatlari va oiladagi o'zgargan munosabatlar og'ir sinovga aylanadi.",
+    "category": "Drama",
+    "tags": [
+      "movies",
+      "drama",
+      "war",
+      "thriller"
+    ],
+    "isPinned": false,
+    "createdAt": "2026-12-29T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2009"
+  },
+  {
+    "id": "movie-rick-and-morty",
+    "title": "Rick and Morty",
+    "url": "https://www.imdb.com/title/tt2861424/",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTThjHs93XnNMr0_G5eO-XkQSIx0enszhNvAJp4v8vJQvAdKGnuIk5QDno&s=10",
+    "description": "Daho olim Rick Sanchez va uning xavotirli nabirasi Morty turli o'lchamlar bo'ylab xavfli, g'alati va kulgili sarguzashtlarga tushib qoladi.",
+    "category": "Animation",
+    "tags": ["animation", "comedy", "sci-fi", "series"],
+    "isPinned": false,
+    "createdAt": "2026-12-29T00:00:00.000Z",
+    "resourceType": "movie",
+    "year": "2013"
+  },
+  { "id": "movie-nightcrawler", "title": "Nightcrawler", "url": "https://www.imdb.com/title/tt2872718/", "image": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p10939779_p_v10_ad.jpg", "description": "Ish izlayotgan Lou Bloom Los-Anjelesdagi tungi jinoyat jurnalistikasi olamiga kirib, kuzatuvchi va voqea ishtirokchisi o'rtasidagi chegarani buzadi.", "category": "Thriller", "tags": ["movies", "psychological", "crime", "thriller"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "2014" },
+  { "id": "movie-prisoners", "title": "Prisoners", "url": "https://www.imdb.com/title/tt1392214/", "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTIzMjQ1NV5BMl5BanBnXkFtZTcwNDc3MzM5OQ@@._V1_.jpg", "description": "Qizi yo'qolganidan so'ng Keller Dover politsiya izlanishidan qoniqmay, adolatni o'z qo'liga oladi va xavfli haqiqatni izlaydi.", "category": "Thriller", "tags": ["movies", "crime", "mystery", "thriller"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "2013" },
+  { "id": "movie-a-man-called-otto", "title": "A Man Called Otto", "url": "https://www.imdb.com/title/tt7405458/", "image": "https://m.media-amazon.com/images/M/MV5BZjFhMzQwZDEtMTg2MC00YWM1LWI1NDAtNzM5ODczYzg2OGRmXkEyXkFqcGc@._V1_.jpg", "description": "Xotinidan ayrilgan va hayotdan umidini uzgan Otto yangi qo'shnilar bilan kutilmagan do'stlik orqali yana yashash sababini topadi.", "category": "Drama", "tags": ["movies", "drama", "comedy"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "2022" },
+  { "id": "movie-green-book", "title": "Green Book", "url": "https://www.imdb.com/title/tt6966692/", "image": "https://placehold.co/500x750/172554/e2e8f0?text=Green+Book", "description": "1962-yilda iste'dodli qora tanli pianinochi Don Shirley AQSh janubida gastrolga chiqadi. Uning haydovchisi Tony Lip bilan safar davomida irqchilik, xavf va kutilmagan do'stlikni boshdan kechiradi.", "category": "Drama", "tags": ["movies", "drama", "comedy", "biography"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "2018" },
+  { "id": "movie-matilda-1996", "title": "Matilda", "url": "https://www.imdb.com/title/tt0117008/", "image": "https://placehold.co/500x750/172554/e2e8f0?text=Matilda", "description": "Aqlli va telekinetik qobiliyatga ega Matilda mehrsiz oilasiga qarshi turib, mehribon o'qituvchisini zolim direktor zulmidan ozod qilishga harakat qiladi.", "category": "Fantasy", "tags": ["movies", "family", "comedy", "fantasy"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "1996" },
+  { "id": "movie-the-green-mile", "title": "The Green Mile", "url": "https://www.imdb.com/title/tt0120689/", "image": "https://placehold.co/500x750/172554/e2e8f0?text=The+Green+Mile", "description": "O'lim jazosiga hukm qilingan mahbuslar bo'limi qo'riqchisi Paul Edgecomb g'ayritabiiy qobiliyatga ega muloyim mahbus John Coffey bilan uchrashadi.", "category": "Drama", "tags": ["movies", "drama", "fantasy", "prison"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "1999" },
+  { "id": "movie-tom-and-jerry", "title": "Tom and Jerry", "url": "https://www.imdb.com/title/tt37522729/", "image": "https://placehold.co/500x750/172554/e2e8f0?text=Tom+and+Jerry", "description": "Tom ismli mushuk va Jerry ismli sichqonning turli tuzoqlar, quvishlar va kutilmagan hamkorliklarga boy klassik animatsion sarguzashtlari.", "category": "Animation", "tags": ["animation", "comedy", "family", "series"], "isPinned": false, "createdAt": "2026-12-29T00:00:00.000Z", "resourceType": "movie", "year": "1940" }
 ]
